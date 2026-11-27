@@ -38,7 +38,7 @@ const INK = { naturals: [91, 45, 142], "nails-n-beyond": [91, 45, 142] };
 // of the canvas as ragged half-transparent pixels, visible as a jagged edge at any real size. The
 // official assets are 400x213 and 1280x648 with 3% and 1% fringe respectively, so there is nothing
 // to key — only to ink and fit.
-const PREKEYED = new Set(["nails-n-beyond"]);
+const PREKEYED = new Set(["nails-n-beyond", "mangifera"]); // mangifera: supplied as a transparent PNG (27 Nov 2026)
 // Logos supplied as a LIGHT mark on a solid brand colour, usually a social-media avatar that has
 // been through JPEG. Colour-distance keying destroys these: the compression leaves a halo of
 // in-between pixels around every letter, each one far enough from the background colour to survive

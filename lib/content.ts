@@ -511,6 +511,9 @@ export const logos: { primary: ClientLogo[]; more: ClientLogo[] } = {
     // Added 18 Nov at Jothi's instruction: social media and Meta ads for 2027–28 admissions, under
     // contract. Same rule as Naturals — no case page yet, so no link.
     { name: "SKPC — Sri Kanyaka Parameswari Arts & Science College for Women", file: "skpc", pale: true },
+    // Added 27 Nov at Jothi's instruction. Logo supplied as a transparent orange wordmark; pale for the grey rest state,
+    // wide because it is a 4:1 wordmark. No case page yet, so no link.
+    { name: "Mangifera", file: "mangifera", pale: true, wide: true },
     { name: "Ram Textiles", file: "ram", caseSlug: "ram" },
     { name: "Sri Raja Rajeswari Traders", file: "srr", caseSlug: "srr" },
     { name: "Tharunis Jewellery", file: "tharunis", caseSlug: "tharunis" },
