@@ -45,7 +45,7 @@ The first uses an AI presenter: a generated person who talks to camera, holds up
 
 The second keeps the creator style but generates the footage instead of the person. Product close-ups, quick scene changes, captions and a voiceover are cut together the way a creator would cut them. No synthetic human appears at all.
 
-That difference matters for labels and rules, which come up below. For now the useful definition is simple. AI UGC borrows the look of user-generated content so that each new idea costs a script and an afternoon, not a shoot.
+That difference matters for labels and rules, which come up below. For now the useful definition is simple. AI UGC borrows the look of user-generated content so that each new idea costs a script and an afternoon, not a shoot. You can see both kinds, including AI-avatar films made for a paying client, in the work on [Creative Lab](/creative-lab/).
 
 ## The real benefit is more angles, in the format people watch
 
@@ -84,7 +84,7 @@ And if your budget is small, start with what's free. Meta's own Advantage+ creat
 ## What I'd do Monday
 
 1. Write down five different reasons people buy your product. Each one is a separate ad angle and a separate script.
-2. Make one short video per angle, AI presenter or AI footage, with the presenter written as a guide who explains, never as a customer who "tried it".
+2. Make one short video per angle, AI presenter or AI footage, with the presenter written as a guide who explains, never as a customer who "tried it". If you want to see one made on your own product before you start, ask for [a free sample ad on Creative Lab](/creative-lab/#free).
 3. Switch on video generation for your static product images in Advantage+ creative and run those alongside, so you're testing against Meta's free option.
 4. Label anything with a synthetic person in it. For Indian audiences, use wording like "Audio/Video created using AI"; on Meta, expect the platform's own label as well.
 5. Ask three real customers for a phone video. Use those for the testimonial slot and AI for everything else.
