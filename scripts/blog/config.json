@@ -73,6 +73,10 @@
     {
       "text": "book a call",
       "href": "/apply/"
+    },
+    {
+      "text": "Creative Lab",
+      "href": "/creative-lab/"
     }
   ],
   "receipts": [
