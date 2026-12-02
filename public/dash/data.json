@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-01T12:00:56.922Z",
+  "generatedAt": "2026-12-02T18:24:22.115Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-11-01",
-      "end": "2026-11-29"
+      "start": "2026-11-02",
+      "end": "2026-11-30"
     },
     "totals": {
       "clicks": 18,
-      "impressions": 320,
-      "ctr": 0.05625,
-      "position": 16.484375
+      "impressions": 329,
+      "ctr": 0.0547112462006079,
+      "position": 16.638297872340427
     },
     "previous": {
       "clicks": 22,
-      "impressions": 143,
-      "ctr": 0.15384615384615385,
-      "position": 12.447552447552448
+      "impressions": 144,
+      "ctr": 0.1527777777777778,
+      "position": 12.409722222222221
     },
     "daily": [
       {
@@ -544,6 +544,13 @@
         "impressions": 9,
         "ctr": 0,
         "position": 19.88888888888889
+      },
+      {
+        "key": "2026-11-30",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 19.90909090909091
       }
     ],
     "queries": [
@@ -697,16 +704,23 @@
       {
         "key": "nova attire",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 11
+        "position": 9
       },
       {
         "key": "sathyam labels",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 9,
         "ctr": 0,
-        "position": 10.25
+        "position": 10.333333333333334
+      },
+      {
+        "key": "sathyam textiles tirupur",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39
       },
       {
         "key": "specialise peopl advice on getting a brand recommended by ai search",
@@ -797,16 +811,16 @@
       {
         "key": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 17,
         "ctr": 0,
-        "position": 16.8125
+        "position": 19.352941176470587
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
         "clicks": 0,
-        "impressions": 100,
+        "impressions": 105,
         "ctr": 0,
-        "position": 28.44
+        "position": 27.247619047619047
       },
       {
         "key": "https://jothiswaroop.com/blog/dental-clinic-missed-calls-after-hours/",
@@ -818,9 +832,9 @@
       {
         "key": "https://jothiswaroop.com/blog/do-meta-ads-budget-under-1/",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 5,
         "ctr": 0,
-        "position": 25
+        "position": 35
       },
       {
         "key": "https://jothiswaroop.com/blog/google-ads-b2b-manufacturers-run-search/",
@@ -839,9 +853,9 @@
       {
         "key": "https://jothiswaroop.com/blog/read-meta-ads-report-as-founder/",
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 20,
         "ctr": 0,
-        "position": 19.095238095238095
+        "position": 19.6
       },
       {
         "key": "https://jothiswaroop.com/blog/what-4248-wholesale-leads-cost-tirupur/",
@@ -902,9 +916,9 @@
       {
         "key": "https://jothiswaroop.com/work/nova/",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 8,
         "ctr": 0,
-        "position": 13.571428571428571
+        "position": 12.75
       },
       {
         "key": "https://jothiswaroop.com/work/ram/",
@@ -916,9 +930,9 @@
       {
         "key": "https://jothiswaroop.com/work/sathyam/",
         "clicks": 0,
-        "impressions": 33,
+        "impressions": 35,
         "ctr": 0,
-        "position": 13.545454545454545
+        "position": 14.17142857142857
       },
       {
         "key": "https://jothiswaroop.com/work/srr/",
@@ -939,9 +953,9 @@
       {
         "key": "ind",
         "clicks": 18,
-        "impressions": 143,
-        "ctr": 0.1258741258741259,
-        "position": 6.34965034965035
+        "impressions": 145,
+        "ctr": 0.12413793103448276,
+        "position": 6.379310344827586
       },
       {
         "key": "are",
@@ -965,11 +979,18 @@
         "position": 7
       },
       {
+        "key": "aze",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 39
+      },
+      {
         "key": "bgd",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 26.5
+        "position": 44
       },
       {
         "key": "bgr",
@@ -998,36 +1019,29 @@
         "impressions": 3,
         "ctr": 0,
         "position": 17.333333333333332
-      },
-      {
-        "key": "col",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 42.5
       }
     ],
     "devices": [
       {
         "key": "DESKTOP",
         "clicks": 14,
-        "impressions": 242,
-        "ctr": 0.05785123966942149,
-        "position": 17.876033057851238
+        "impressions": 246,
+        "ctr": 0.056910569105691054,
+        "position": 17.61382113821138
       },
       {
         "key": "MOBILE",
         "clicks": 4,
-        "impressions": 78,
-        "ctr": 0.05128205128205128,
-        "position": 12.166666666666666
+        "impressions": 83,
+        "ctr": 0.04819277108433735,
+        "position": 13.74698795180723
       }
     ]
   },
   "cloudflare": {
     "range": {
-      "start": "2026-11-01",
-      "end": "2026-12-01"
+      "start": "2026-11-02",
+      "end": "2026-12-02"
     },
     "totals": {
       "views": 0,
@@ -1042,12 +1056,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1793404800000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1220,6 +1228,12 @@
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
         "Date": "/Date(1795910400000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1795996800000)/",
         "Impressions": 0
       }
     ],
@@ -1669,8 +1683,8 @@
       {
         "url": "https://jothiswaroop.com/blog/ai-ugc-ads-benefits-limits/",
         "verdict": "NEUTRAL",
-        "coverage": "URL is unknown to Google",
-        "crawledAs": "",
+        "coverage": "Discovered - currently not indexed",
+        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
         "lastCrawl": null,
         "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
         "indexing": "INDEXING_STATE_UNSPECIFIED",
