@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-02T18:24:22.115Z",
+  "generatedAt": "2026-12-03T22:14:14.707Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-11-02",
-      "end": "2026-11-30"
+      "start": "2026-11-03",
+      "end": "2026-12-01"
     },
     "totals": {
-      "clicks": 18,
-      "impressions": 329,
-      "ctr": 0.0547112462006079,
-      "position": 16.638297872340427
+      "clicks": 15,
+      "impressions": 331,
+      "ctr": 0.045317220543806644,
+      "position": 16.661631419939578
     },
     "previous": {
-      "clicks": 22,
-      "impressions": 144,
-      "ctr": 0.1527777777777778,
-      "position": 12.409722222222221
+      "clicks": 24,
+      "impressions": 149,
+      "ctr": 0.1610738255033557,
+      "position": 12.10738255033557
     },
     "daily": [
       {
@@ -551,6 +551,13 @@
         "impressions": 11,
         "ctr": 0,
         "position": 19.90909090909091
+      },
+      {
+        "key": "2026-12-01",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 8.125
       }
     ],
     "queries": [
@@ -761,17 +768,17 @@
     "pages": [
       {
         "key": "https://jothiswaroop.com/",
-        "clicks": 16,
+        "clicks": 14,
         "impressions": 100,
-        "ctr": 0.16,
-        "position": 3.71
+        "ctr": 0.14,
+        "position": 3.64
       },
       {
         "key": "https://jothiswaroop.com/about/",
-        "clicks": 2,
-        "impressions": 100,
-        "ctr": 0.02,
-        "position": 9.51
+        "clicks": 1,
+        "impressions": 101,
+        "ctr": 0.009900990099009901,
+        "position": 9.871287128712872
       },
       {
         "key": "https://jothiswaroop.com/ai-ads/",
@@ -797,9 +804,9 @@
       {
         "key": "https://jothiswaroop.com/blog/",
         "clicks": 0,
-        "impressions": 33,
+        "impressions": 34,
         "ctr": 0,
-        "position": 9.787878787878787
+        "position": 9.823529411764707
       },
       {
         "key": "https://jothiswaroop.com/blog/advertising-indian-manufactured-apparel-brand-uk/",
@@ -811,9 +818,9 @@
       {
         "key": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 16,
         "ctr": 0,
-        "position": 19.352941176470587
+        "position": 20.25
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
@@ -832,9 +839,9 @@
       {
         "key": "https://jothiswaroop.com/blog/do-meta-ads-budget-under-1/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 35
+        "position": 30.333333333333332
       },
       {
         "key": "https://jothiswaroop.com/blog/google-ads-b2b-manufacturers-run-search/",
@@ -849,6 +856,13 @@
         "impressions": 8,
         "ctr": 0,
         "position": 24.375
+      },
+      {
+        "key": "https://jothiswaroop.com/blog/meta-ads-dental-clinics-uk-real/",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 7
       },
       {
         "key": "https://jothiswaroop.com/blog/read-meta-ads-report-as-founder/",
@@ -867,9 +881,9 @@
       {
         "key": "https://jothiswaroop.com/creative-lab/",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0,
-        "position": 8.25
+        "position": 7.5
       },
       {
         "key": "https://jothiswaroop.com/pricing/",
@@ -952,10 +966,10 @@
     "countries": [
       {
         "key": "ind",
-        "clicks": 18,
+        "clicks": 15,
         "impressions": 145,
-        "ctr": 0.12413793103448276,
-        "position": 6.379310344827586
+        "ctr": 0.10344827586206896,
+        "position": 6.393103448275862
       },
       {
         "key": "are",
@@ -1002,9 +1016,9 @@
       {
         "key": "bra",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 54
+        "position": 48
       },
       {
         "key": "brn",
@@ -1024,24 +1038,24 @@
     "devices": [
       {
         "key": "DESKTOP",
-        "clicks": 14,
-        "impressions": 246,
-        "ctr": 0.056910569105691054,
-        "position": 17.61382113821138
+        "clicks": 12,
+        "impressions": 249,
+        "ctr": 0.04819277108433735,
+        "position": 17.457831325301203
       },
       {
         "key": "MOBILE",
-        "clicks": 4,
-        "impressions": 83,
-        "ctr": 0.04819277108433735,
-        "position": 13.74698795180723
+        "clicks": 3,
+        "impressions": 82,
+        "ctr": 0.036585365853658534,
+        "position": 14.24390243902439
       }
     ]
   },
   "cloudflare": {
     "range": {
-      "start": "2026-11-02",
-      "end": "2026-12-02"
+      "start": "2026-11-03",
+      "end": "2026-12-03"
     },
     "totals": {
       "views": 0,
@@ -1056,12 +1070,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1793491200000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1234,6 +1242,12 @@
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
         "Date": "/Date(1795996800000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1796083200000)/",
         "Impressions": 0
       }
     ],
@@ -1497,8 +1511,8 @@
   },
   "indexStatus": {
     "checked": 29,
-    "indexed": 27,
-    "notIndexed": 2,
+    "indexed": 28,
+    "notIndexed": 1,
     "urls": [
       {
         "url": "https://jothiswaroop.com/",
@@ -1533,8 +1547,8 @@
       {
         "url": "https://jothiswaroop.com/services/",
         "verdict": "NEUTRAL",
-        "coverage": "Discovered - currently not indexed",
-        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+        "coverage": "URL is unknown to Google",
+        "crawledAs": "",
         "lastCrawl": null,
         "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
         "indexing": "INDEXING_STATE_UNSPECIFIED",
@@ -1682,12 +1696,12 @@
       },
       {
         "url": "https://jothiswaroop.com/blog/ai-ugc-ads-benefits-limits/",
-        "verdict": "NEUTRAL",
-        "coverage": "Discovered - currently not indexed",
-        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
-        "lastCrawl": null,
-        "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-        "indexing": "INDEXING_STATE_UNSPECIFIED",
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-12-02T18:43:47Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
         "canonical": null
       },
       {
