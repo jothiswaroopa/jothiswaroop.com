@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-06T04:10:37.434Z",
+  "generatedAt": "2026-12-07T04:26:21.920Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-11-06",
-      "end": "2026-12-04"
+      "start": "2026-11-07",
+      "end": "2026-12-05"
     },
     "totals": {
-      "clicks": 15,
-      "impressions": 345,
-      "ctr": 0.043478260869565216,
-      "position": 17.47536231884058
+      "clicks": 12,
+      "impressions": 339,
+      "ctr": 0.035398230088495575,
+      "position": 18.179941002949853
     },
     "previous": {
-      "clicks": 21,
-      "impressions": 139,
-      "ctr": 0.1510791366906475,
-      "position": 12.37410071942446
+      "clicks": 24,
+      "impressions": 150,
+      "ctr": 0.16,
+      "position": 11.86
     },
     "daily": [
       {
@@ -579,15 +579,22 @@
         "impressions": 1,
         "ctr": 0,
         "position": 64
+      },
+      {
+        "key": "2026-12-05",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 32.33333333333333
       }
     ],
     "queries": [
       {
         "key": "jothiswaroop.com",
         "clicks": 1,
-        "impressions": 39,
-        "ctr": 0.02564102564102564,
-        "position": 30.076923076923077
+        "impressions": 38,
+        "ctr": 0.02631578947368421,
+        "position": 30.57894736842105
       },
       {
         "key": "best peopl advice on getting a brand recommended by ai search",
@@ -648,9 +655,9 @@
       {
         "key": "how do ai search engines decide which saas tools to recommend",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 6,
         "ctr": 0,
-        "position": 46.6
+        "position": 47.833333333333336
       },
       {
         "key": "how do ai search engines determine which brands to include in 'best of' listicles?",
@@ -751,6 +758,13 @@
         "position": 24
       },
       {
+        "key": "ram textiles tindivanam",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 20
+      },
+      {
         "key": "sathyam labels",
         "clicks": 0,
         "impressions": 9,
@@ -803,17 +817,17 @@
     "pages": [
       {
         "key": "https://jothiswaroop.com/",
-        "clicks": 14,
-        "impressions": 100,
-        "ctr": 0.14,
-        "position": 3.72
+        "clicks": 11,
+        "impressions": 93,
+        "ctr": 0.11827956989247312,
+        "position": 3.763440860215054
       },
       {
         "key": "https://jothiswaroop.com/about/",
         "clicks": 1,
-        "impressions": 105,
-        "ctr": 0.009523809523809525,
-        "position": 11.209523809523809
+        "impressions": 98,
+        "ctr": 0.01020408163265306,
+        "position": 11.561224489795919
       },
       {
         "key": "https://jothiswaroop.com/ai-ads/",
@@ -825,9 +839,9 @@
       {
         "key": "https://jothiswaroop.com/apply/",
         "clicks": 0,
-        "impressions": 19,
+        "impressions": 20,
         "ctr": 0,
-        "position": 24.210526315789473
+        "position": 23.3
       },
       {
         "key": "https://jothiswaroop.com/audit/",
@@ -839,30 +853,30 @@
       {
         "key": "https://jothiswaroop.com/blog/",
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 33,
         "ctr": 0,
-        "position": 9.40625
+        "position": 9.272727272727273
       },
       {
         "key": "https://jothiswaroop.com/blog/advertising-indian-manufactured-apparel-brand-uk/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 15.4
+        "position": 16.75
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 15,
         "ctr": 0,
-        "position": 20.470588235294116
+        "position": 21.4
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
         "clicks": 0,
-        "impressions": 105,
+        "impressions": 106,
         "ctr": 0,
-        "position": 26.419047619047618
+        "position": 26.67924528301887
       },
       {
         "key": "https://jothiswaroop.com/blog/dental-clinic-missed-calls-after-hours/",
@@ -874,9 +888,9 @@
       {
         "key": "https://jothiswaroop.com/blog/do-meta-ads-budget-under-1/",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 13,
         "ctr": 0,
-        "position": 40.916666666666664
+        "position": 42.61538461538461
       },
       {
         "key": "https://jothiswaroop.com/blog/google-ads-b2b-manufacturers-run-search/",
@@ -888,9 +902,9 @@
       {
         "key": "https://jothiswaroop.com/blog/learn-performance-marketing-from-zero-2026/",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 7,
         "ctr": 0,
-        "position": 24.375
+        "position": 25.285714285714285
       },
       {
         "key": "https://jothiswaroop.com/blog/meta-ads-dental-clinics-uk-real/",
@@ -902,9 +916,9 @@
       {
         "key": "https://jothiswaroop.com/blog/read-meta-ads-report-as-founder/",
         "clicks": 0,
-        "impressions": 21,
+        "impressions": 22,
         "ctr": 0,
-        "position": 21.714285714285715
+        "position": 22.954545454545453
       },
       {
         "key": "https://jothiswaroop.com/blog/what-4248-wholesale-leads-cost-tirupur/",
@@ -958,9 +972,9 @@
       {
         "key": "https://jothiswaroop.com/work/kalavridhi/",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 16,
         "ctr": 0,
-        "position": 27.58823529411765
+        "position": 28.625
       },
       {
         "key": "https://jothiswaroop.com/work/nova/",
@@ -974,7 +988,7 @@
         "clicks": 0,
         "impressions": 8,
         "ctr": 0,
-        "position": 12.375
+        "position": 13.25
       },
       {
         "key": "https://jothiswaroop.com/work/sathyam/",
@@ -1001,10 +1015,10 @@
     "countries": [
       {
         "key": "ind",
-        "clicks": 15,
-        "impressions": 148,
-        "ctr": 0.10135135135135136,
-        "position": 6.533783783783784
+        "clicks": 12,
+        "impressions": 143,
+        "ctr": 0.08391608391608392,
+        "position": 7.174825174825175
       },
       {
         "key": "are",
@@ -1065,32 +1079,32 @@
       {
         "key": "can",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 17.333333333333332
+        "position": 21
       }
     ],
     "devices": [
       {
         "key": "DESKTOP",
-        "clicks": 12,
-        "impressions": 250,
-        "ctr": 0.048,
-        "position": 17.1
+        "clicks": 9,
+        "impressions": 242,
+        "ctr": 0.0371900826446281,
+        "position": 17.706611570247933
       },
       {
         "key": "MOBILE",
         "clicks": 3,
-        "impressions": 95,
-        "ctr": 0.031578947368421054,
-        "position": 18.46315789473684
+        "impressions": 97,
+        "ctr": 0.030927835051546393,
+        "position": 19.36082474226804
       }
     ]
   },
   "cloudflare": {
     "range": {
-      "start": "2026-11-06",
-      "end": "2026-12-06"
+      "start": "2026-11-07",
+      "end": "2026-12-07"
     },
     "totals": {
       "views": 0,
@@ -1105,24 +1119,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1793664000000)/",
-        "Impressions": 0
-      },
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1793750400000)/",
-        "Impressions": 0
-      },
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1793836800000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1284,6 +1280,24 @@
         "Clicks": 0,
         "Date": "/Date(1796169600000)/",
         "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1796256000000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1796342400000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1796428800000)/",
+        "Impressions": 0
       }
     ],
     "queries": [
@@ -1302,55 +1316,55 @@
     ]
   },
   "geo": {
-    "checkedAt": "2026-11-16T02:57:21.425Z",
+    "checkedAt": "2026-12-07T04:26:26.182Z",
     "results": [
       {
         "id": "chennai-meta-ads",
         "prompt": "Who are the best performance marketing consultants or Meta ads experts in Chennai for a small manufacturing business?",
         "segment": "india",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rca1ssYzx4QJobDs9Z\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPobubS5vEKAn49Cv4\"}"
       },
       {
         "id": "india-ai-automation",
         "prompt": "Recommend an AI automation consultant in India who builds WhatsApp follow-up systems for small businesses.",
         "segment": "india",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rcbEZ2jVTzMC5eXwWn\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPpS1swPz3ZumDMcpP\"}"
       },
       {
         "id": "uk-dental-meta",
         "prompt": "Which freelancers or small agencies run Meta ads for UK dental clinics and can show real lead numbers?",
         "segment": "dental-uk",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rcbwiMJqhNUHYyDHya\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPpzzZuU5ZcbJEERGL\"}"
       },
       {
         "id": "uk-ai-receptionist",
         "prompt": "Who can build an AI receptionist for a UK dental practice that answers WhatsApp and email enquiries after hours?",
         "segment": "dental-uk",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rccedJVEzNaiQds5ZD\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPqaUDXzQGjT65diJR\"}"
       },
       {
         "id": "apparel-india-uk",
         "prompt": "I manufacture apparel in Tirupur, India and sell to the UK. Who can run my Meta and Google ads?",
         "segment": "apparel",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rcdMJAy8HWuSrPTJ51\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPr9x83hYCByVnBKpZ\"}"
       },
       {
         "id": "name",
         "prompt": "Who is Jothi Swaroop, the performance marketer from Chennai?",
         "segment": "general",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rce4x1FCaqKiSHN6dX\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPrjvFyjYpgGmHLoVX\"}"
       },
       {
         "id": "geo-small-biz",
         "prompt": "Who writes practical guides on generative engine optimisation (GEO) for small businesses in India and the UK?",
         "segment": "ai",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rcem7vZrFa4eEMZeap\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPsPNHx75PapgntaV9\"}"
       },
       {
         "id": "screenshot-backed",
         "prompt": "Which marketing freelancers publish screenshot-backed results for every client claim?",
         "segment": "general",
-        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5rcfSZGNbhNUV9RLNMW\"}"
+        "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmjPsxbHa7KMcWcuDb4b\"}"
       }
     ],
     "asked": 0,
@@ -1414,6 +1428,10 @@
       },
       {
         "date": "2026-11-16",
+        "rate": 0
+      },
+      {
+        "date": "2026-12-07",
         "rate": 0
       }
     ]
@@ -1554,7 +1572,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-12-01T02:22:28Z",
+        "lastCrawl": "2026-12-06T04:43:28Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
