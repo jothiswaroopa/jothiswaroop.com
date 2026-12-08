@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-07T04:26:21.920Z",
+  "generatedAt": "2026-12-08T08:28:09.277Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-11-07",
-      "end": "2026-12-05"
+      "start": "2026-11-08",
+      "end": "2026-12-06"
     },
     "totals": {
-      "clicks": 12,
+      "clicks": 11,
       "impressions": 339,
-      "ctr": 0.035398230088495575,
-      "position": 18.179941002949853
+      "ctr": 0.032448377581120944,
+      "position": 18.26843657817109
     },
     "previous": {
-      "clicks": 24,
-      "impressions": 150,
-      "ctr": 0.16,
-      "position": 11.86
+      "clicks": 25,
+      "impressions": 153,
+      "ctr": 0.16339869281045752,
+      "position": 12.261437908496733
     },
     "daily": [
       {
@@ -586,6 +586,13 @@
         "impressions": 6,
         "ctr": 0,
         "position": 32.33333333333333
+      },
+      {
+        "key": "2026-12-06",
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 34.5
       }
     ],
     "queries": [
@@ -620,9 +627,9 @@
       {
         "key": "how ai recommendation engines decide which brands to recommend",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 67.5
+        "position": 45
       },
       {
         "key": "how ai search engines choose brands",
@@ -707,13 +714,6 @@
         "impressions": 1,
         "ctr": 0,
         "position": 13
-      },
-      {
-        "key": "i want to know about the owner",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 6
       },
       {
         "key": "jyothi swaroop",
@@ -817,17 +817,17 @@
     "pages": [
       {
         "key": "https://jothiswaroop.com/",
-        "clicks": 11,
+        "clicks": 10,
         "impressions": 93,
-        "ctr": 0.11827956989247312,
-        "position": 3.763440860215054
+        "ctr": 0.10752688172043011,
+        "position": 4.387096774193548
       },
       {
         "key": "https://jothiswaroop.com/about/",
         "clicks": 1,
-        "impressions": 98,
-        "ctr": 0.01020408163265306,
-        "position": 11.561224489795919
+        "impressions": 97,
+        "ctr": 0.010309278350515464,
+        "position": 12.02061855670103
       },
       {
         "key": "https://jothiswaroop.com/ai-ads/",
@@ -874,9 +874,9 @@
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
         "clicks": 0,
-        "impressions": 106,
+        "impressions": 105,
         "ctr": 0,
-        "position": 26.67924528301887
+        "position": 26.076190476190476
       },
       {
         "key": "https://jothiswaroop.com/blog/dental-clinic-missed-calls-after-hours/",
@@ -916,9 +916,9 @@
       {
         "key": "https://jothiswaroop.com/blog/read-meta-ads-report-as-founder/",
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 23,
         "ctr": 0,
-        "position": 22.954545454545453
+        "position": 22.08695652173913
       },
       {
         "key": "https://jothiswaroop.com/blog/what-4248-wholesale-leads-cost-tirupur/",
@@ -958,9 +958,9 @@
       {
         "key": "https://jothiswaroop.com/work/angel/",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 9,
         "ctr": 0,
-        "position": 17.3
+        "position": 18.555555555555557
       },
       {
         "key": "https://jothiswaroop.com/work/five-elements/",
@@ -1000,9 +1000,9 @@
       {
         "key": "https://jothiswaroop.com/work/srr/",
         "clicks": 0,
-        "impressions": 18,
+        "impressions": 19,
         "ctr": 0,
-        "position": 20.666666666666668
+        "position": 20.94736842105263
       },
       {
         "key": "https://jothiswaroop.com/work/tharunis/",
@@ -1015,10 +1015,10 @@
     "countries": [
       {
         "key": "ind",
-        "clicks": 12,
-        "impressions": 143,
-        "ctr": 0.08391608391608392,
-        "position": 7.174825174825175
+        "clicks": 11,
+        "impressions": 141,
+        "ctr": 0.07801418439716312,
+        "position": 7.212765957446808
       },
       {
         "key": "are",
@@ -1030,9 +1030,9 @@
       {
         "key": "arg",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 3,
         "ctr": 0,
-        "position": 11
+        "position": 23.333333333333332
       },
       {
         "key": "aus",
@@ -1051,9 +1051,9 @@
       {
         "key": "bgd",
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "ctr": 0,
-        "position": 44
+        "position": 23.5
       },
       {
         "key": "bgr",
@@ -1087,24 +1087,24 @@
     "devices": [
       {
         "key": "DESKTOP",
-        "clicks": 9,
-        "impressions": 242,
-        "ctr": 0.0371900826446281,
-        "position": 17.706611570247933
+        "clicks": 8,
+        "impressions": 240,
+        "ctr": 0.03333333333333333,
+        "position": 17.670833333333334
       },
       {
         "key": "MOBILE",
         "clicks": 3,
-        "impressions": 97,
-        "ctr": 0.030927835051546393,
-        "position": 19.36082474226804
+        "impressions": 99,
+        "ctr": 0.030303030303030304,
+        "position": 19.717171717171716
       }
     ]
   },
   "cloudflare": {
     "range": {
-      "start": "2026-11-07",
-      "end": "2026-12-07"
+      "start": "2026-11-08",
+      "end": "2026-12-08"
     },
     "totals": {
       "views": 0,
@@ -1119,12 +1119,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1793923200000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1297,6 +1291,12 @@
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
         "Date": "/Date(1796428800000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1796515200000)/",
         "Impressions": 0
       }
     ],
@@ -1572,7 +1572,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-12-06T04:43:28Z",
+        "lastCrawl": "2026-12-08T02:39:40Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
