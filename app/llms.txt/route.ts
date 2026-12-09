@@ -38,6 +38,13 @@ Based in Chennai. Serves ${site.areas.join(", ")} and the rest of the city, plus
 
 ${localPages.map((p) => `- [${p.name} in Chennai](https://jothiswaroop.com/chennai/${p.slug}/): ${p.description}`).join("\n")}
 
+## Creative Lab: AI UGC ads, AI video ads and AI ad films
+
+- What it is: Jothi's AI video ad service. Creator-style AI UGC ads (reviews, unboxings, routines, street interviews) and studio-look AI commercials, scripted from the ads already running longest in a brand's market, each made with several openings to test. The products, labels and claims are the client's real ones; the people on screen are AI.
+- For brands abroad (US, UK, Australia): https://jothiswaroop.com/creative-lab/ — free watermarked sample ad in 48 hours; Test batch $1,000 for 8 ads; Growth $2,500 a month (16 ads + 1 studio commercial); Scale $5,000 a month (30 ads + 2 studio commercials). Month to month.
+- For Indian brands: https://jothiswaroop.com/creative-lab/india/ — AI ad films in Tamil, Hindi, Telugu, Malayalam, Kannada and English; Starter ₹9,000 a month (2 films), Growth ₹16,000 (4 films), Scale ₹32,000 (8 films), single film ₹5,000.
+- Client AI work: AI-avatar films in Tamil for two insurance agents (Galaxy Health, SSK), a creator-style ad for Top-5 El Alimentos, a jewellery commercial for House of Vummudi, and the VROOM 2026 rally anthem film in four languages.
+
 ## Case studies with published numbers
 
 ${cases.map((c) => `- [${c.client} — ${c.result}](https://jothiswaroop.com/work/${c.slug}/): ${c.industry}, ${c.location}, ${c.year}. Source: ${c.measured?.source ?? "Meta Ads Manager"}.`).join("\n")}
