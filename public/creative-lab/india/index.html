@@ -1410,6 +1410,81 @@ html.in .r-us{display:none!important}
 /* creative engineering, said loudly */
 .eyebrow .eb-k{color:var(--ink);font-weight:700;letter-spacing:.01em}
 .ce-h{max-width:18ch;margin-left:auto;margin-right:auto}
+
+/* ===== v2: proof strip under the hero ===== */
+.proofbar{display:inline-flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:0;margin:26px auto 0;padding:10px 8px;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh-1);max-width:100%}
+.proofbar .pb-k{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:6px 12px}
+.proofbar .pb-i{display:flex;align-items:baseline;gap:7px;padding:6px 13px;border-left:1px solid var(--line-2);font-size:13.5px;color:var(--muted);white-space:nowrap}
+.proofbar .pb-i b{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1;color:var(--ink);letter-spacing:-.01em}
+.proofbar .pb-go{padding:6px 12px;border-left:1px solid var(--line-2);font-size:13.5px;font-weight:600;color:var(--blue);text-decoration:none;white-space:nowrap}
+.proofbar .pb-go:hover{text-decoration:underline}
+@media (max-width:1120px) and (min-width:861px){
+  .proofbar{display:grid;grid-template-columns:repeat(4,auto);row-gap:4px}
+  .proofbar .pb-k,.proofbar .pb-go{grid-column:1/-1;text-align:center;border-left:0}
+  .proofbar .pb-i:nth-of-type(2){border-left:0}
+}
+@media (max-width:860px){
+  .proofbar{display:grid;align-items:stretch;grid-template-columns:1fr 1fr;padding:6px;border-radius:16px;width:100%;max-width:440px}
+  .proofbar .pb-k{grid-column:1/-1;text-align:center;padding:8px 10px 4px}
+  .proofbar .pb-i{flex-direction:column;align-items:center;gap:3px;border-left:0;padding:10px 6px;white-space:normal;text-align:center;font-size:13px;line-height:1.3}
+  .proofbar .pb-i:nth-of-type(even){border-right:1px solid var(--line-2)}
+  .proofbar .pb-i:nth-of-type(n+4){border-top:1px solid var(--line-2)}
+  .proofbar .pb-go{grid-column:1/-1;text-align:center;border-left:0;border-top:1px solid var(--line-2);padding:11px 10px}
+}
+
+@media (max-width:560px){
+  .proofbar{grid-template-columns:repeat(4,1fr);align-items:stretch;margin-top:22px;padding:4px}
+  .proofbar .pb-i{justify-content:flex-start}
+  .proofbar .pb-k{padding:8px 6px 2px;font-size:10.5px}
+  .proofbar .pb-i{padding:8px 3px;font-size:11.5px;line-height:1.25;gap:4px;border-top:0!important;border-right:0!important;border-left:1px solid var(--line-2)}
+  .proofbar .pb-i:nth-of-type(2){border-left:0}
+  .proofbar .pb-i b{font-size:22px}
+  .proofbar .pb-go{padding:9px 10px;font-size:13px}
+}
+/* ===== v2: "pick this if" line on each plan ===== */
+.tier .want{margin:12px 0 4px;font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.18;color:var(--ink);text-wrap:balance}
+.tier .want small{display:block;font:500 10.5px/1 var(--mono);font-style:normal;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+
+/* ===== v2: AI's first try vs the ad you get ===== */
+.chk-sec{padding-top:0}
+.chk-h{max-width:19ch;margin-left:auto;margin-right:auto}
+.chk{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:clamp(16px,3vw,40px);max-width:760px;margin:48px auto 0}
+.chk-side{margin:0;display:flex;flex-direction:column;gap:14px;min-width:0}
+.chk-side figcaption{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center}
+.chk-side figcaption b{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1}
+.chk-badge{font:600 11.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:7px 11px;border-radius:999px}
+.chk-side.bad .chk-badge{background:#F9E1DA;color:var(--no)}
+.chk-side.good .chk-badge{background:#DCF0E5;color:var(--ok)}
+.chk .phone{width:100%;max-width:300px;margin:0 auto}
+.chk-side.bad .phone{box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 0 0 3px rgba(184,69,43,.6),var(--sh-2)}
+.chk-side.good .phone{box-shadow:inset 0 0 0 1px rgba(255,255,255,.07),0 0 0 3px rgba(20,131,90,.6),var(--sh-2)}
+.chk video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.chk-ring{position:absolute;left:76%;top:46%;width:38%;aspect-ratio:1;border:3px solid var(--rec);border-radius:50%;translate:-50% -50%;box-shadow:0 0 0 5px rgba(229,72,59,.22),inset 0 0 0 2px rgba(255,255,255,.35);opacity:0;transition:opacity .3s;pointer-events:none}
+.chk-ring.on{opacity:1;animation:chkPulse 1.6s ease-in-out infinite}
+@keyframes chkPulse{50%{scale:1.07}}
+.chk-flag{position:absolute;left:10px;right:10px;top:10px;padding:8px 10px;border-radius:10px;background:var(--rec);color:#fff;font:600 13.5px/1.25 var(--sans);text-align:center;opacity:0;translate:0 -6px;transition:opacity .3s,translate .3s;pointer-events:none;box-shadow:0 8px 18px -8px rgba(0,0,0,.5)}
+.chk-flag.on{opacity:1;translate:0 0}
+.chk-snd{position:absolute;right:10px;bottom:10px;border:0;border-radius:999px;padding:8px 12px;background:rgba(13,13,10,.72);color:#fff;font:600 12.5px/1 var(--sans);cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.chk-snd[aria-pressed="true"]{background:var(--marker);color:var(--ink)}
+.chk-vs{align-self:center;margin-top:40px;font-family:var(--serif);font-style:italic;font-size:30px;color:var(--faint)}
+.chk-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.4}
+.chk-list li{background:var(--card);border:1px solid var(--line-2);border-radius:12px;padding:10px 12px}
+.chk-side.bad .chk-list li{color:var(--no)}
+.chk-side.good .chk-list li{color:var(--ok)}
+.chk-note{max-width:58ch;margin:28px auto 0;text-align:center;font-size:14.5px;color:var(--muted)}
+@media (max-width:560px){
+  .chk{grid-template-columns:1fr 1fr;gap:12px;margin-top:34px}
+  .chk-vs{display:none}
+  .chk-side{gap:10px}
+  .chk-side figcaption b{font-size:22px}
+  .chk-badge{font-size:10px;padding:6px 9px}
+  .chk .phone{border-radius:18px;padding:4px}
+  .chk-flag{font-size:11.5px;left:6px;right:6px;top:6px;padding:6px 6px;border-radius:8px}
+  .chk-snd{font-size:11px;padding:7px 9px;right:6px;bottom:6px}
+  .chk-list{font-size:13.5px}
+  .chk-list li{padding:8px 9px}
+}
+@media (prefers-reduced-motion:reduce){.chk-ring.on{animation:none}}
 </style>
 </head>
 <body>
@@ -1447,6 +1522,14 @@ html.in .r-us{display:none!important}
         <span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>A free sample ad of your product</span>
         <span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Back in 48 hours</span>
         <span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 7.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No call, no charge</span>
+      </div>
+      <div class="proofbar">
+        <span class="pb-k">My track record</span>
+        <span class="pb-i"><b>7,341</b><span>people asked to hear more</span></span>
+        <span class="pb-i"><b>876</b><span>chats started</span></span>
+        <span class="pb-i"><b>9</b><span>businesses I've run ads for</span></span>
+        <span class="pb-i"><b>1,000+</b><span>ads made</span></span>
+        <a class="pb-go" href="#proof">See the proof ↓</a>
       </div>
     </div>
 
@@ -1803,6 +1886,45 @@ html.in .r-us{display:none!important}
     </div>
   </section>
 
+  <!-- 4b · AI'S FIRST TRY VS THE AD YOU GET -->
+  <section id="check" class="chk-sec">
+    <div class="wrap">
+      <div class="center">
+        <p class="label reveal">Why every frame gets checked</p>
+        <h2 class="reveal d1 chk-h">AI's first try often looks fine. <span class="hl">Until you watch the bottle.</span></h2>
+        <p class="lede reveal d2">Same product, same AI creator, same room. On the left, what the AI made on its first try. On the right, the ad that passed my checks.</p>
+      </div>
+      <div class="chk reveal d2" id="chk">
+        <figure class="chk-side bad">
+          <figcaption><span class="chk-badge">✕ Rejected</span><b>AI's first try</b></figcaption>
+          <div class="phone"><div class="screen">
+            <video id="chkA" data-src="../media/raw-n5.mp4" poster="../media/raw-n5.jpg" muted loop playsinline preload="none" aria-label="Rejected AI take: the serum bottle floats in the air beside her head"></video>
+            <span class="chk-ring" id="chkRing" aria-hidden="true"></span>
+            <span class="chk-flag" id="chkFlag" aria-hidden="true">Nobody's holding the bottle</span>
+            <button class="chk-snd" type="button" data-for="chkA" aria-pressed="false">🔊 Sound</button>
+          </div></div>
+          <ul class="chk-list">
+            <li>✕ The bottle floats in the air. No hand is holding it.</li>
+            <li>✕ Then it vanishes for two seconds.</li>
+          </ul>
+        </figure>
+        <div class="chk-vs" aria-hidden="true">vs</div>
+        <figure class="chk-side good">
+          <figcaption><span class="chk-badge">✓ Ready to run</span><b>The ad you get</b></figcaption>
+          <div class="phone"><div class="screen">
+            <video id="chkB" data-src="../media/n5.mp4" poster="../media/n5.jpg" muted loop playsinline preload="none" aria-label="Finished WILLA hair serum ad: the bottle stays in her hand"></video>
+            <button class="chk-snd" type="button" data-for="chkB" aria-pressed="false">🔊 Sound</button>
+          </div></div>
+          <ul class="chk-list">
+            <li>✓ The bottle stays in her hand, every second.</li>
+            <li>✓ The label stays sharp and readable.</li>
+          </ul>
+        </figure>
+      </div>
+      <p class="chk-note reveal">Both are real takes from one of my sample ads (WILLA hair serum). The left one failed my frame-by-frame check and was remade. You only ever see the version that passes.</p>
+    </div>
+  </section>
+
   <!-- 5 · THE WORK -->
   <section id="work" style="padding-top:0">
     <div class="wrap">
@@ -1812,7 +1934,7 @@ html.in .r-us{display:none!important}
           <h2 class="reveal d1">22 films. Each one copies a format that's <span class="hl">already winning.</span></h2>
         </div>
       </div>
-      <p class="lede reveal d2">Sample ads, made to show the full range; <a class="jump" href="#clients">the real client work is right below them ↓</a>. The main ads come with captions and an on-screen headline, ready to post. Hover to preview, tap any film for sound.</p>
+      <p class="lede reveal d2">Sample ads, made to show the full range; <a class="jump" href="#clients"><span class="r-us">the real client work is right below them ↓</span><span class="r-in">the real client work is just above them ↑</span></a>. The main ads come with captions and an on-screen headline, ready to post. Hover to preview, tap any film for sound.</p>
       <div class="chips" role="group" aria-label="Filter by category">
         <button class="chip" aria-pressed="true" data-f="all">All 22</button>
         <button class="chip" aria-pressed="false" data-f="supp">Supplements &amp; fitness</button>
@@ -1895,8 +2017,8 @@ html.in .r-us{display:none!important}
           <div class="screen" role="button" tabindex="0" aria-label="Play WILLA ASMR unboxing with sound"><video src="../media/t3.mp4" poster="../media/t3.jpg" muted loop playsinline preload="none"></video><span class="snd">🔊 <span>Tap for sound</span></span></div>
           <div class="meta"><div class="slate"><span>11 · Trend</span><span>0:12</span></div>
           <h3>WILLA · ASMR unboxing</h3>
-          <div class="tags"><span class="tag">Faceless</span><span class="tag">TikTok Shop</span></div>
-          <p class="why">Hands only, satisfying and cheap to iterate. Native to TikTok Shop.</p></div>
+          <div class="tags"><span class="tag">Faceless</span><span class="tag"><span class="r-us">TikTok Shop</span><span class="r-in">Reels</span></span></div>
+          <p class="why">Hands only, satisfying and cheap to iterate. <span class="r-us">Native to TikTok Shop.</span><span class="r-in">Made for Reels.</span></p></div>
         </article>
         <article class="card" data-c="beauty film">
           <div class="screen" role="button" tabindex="0" aria-label="Play WILLA haircare spot with sound"><video src="../media/n8.mp4" poster="../media/n8.jpg" muted loop playsinline preload="none"></video><span class="snd">🔊 <span>Tap for sound</span></span></div>
@@ -1924,7 +2046,7 @@ html.in .r-us{display:none!important}
           <div class="meta"><div class="slate"><span>15 · UGC</span><span>0:15 · AU</span></div>
           <h3>SOLA · first-sip taste test</h3>
           <div class="tags"><span class="tag">Reaction</span><span class="tag">Cold traffic</span></div>
-          <p class="why">Hook-led reactions are what TikTok rewards, and they carry over to Reels.</p></div>
+          <p class="why"><span class="r-us">Hook-led reactions are what TikTok rewards, and they carry over to Reels.</span><span class="r-in">Hook-led reactions are what Instagram Reels rewards most.</span></p></div>
         </article>
         <article class="card" data-c="fnb">
           <div class="screen" role="button" tabindex="0" aria-label="Play SOLA street interview with sound"><video src="../media/t2.mp4" poster="../media/t2.jpg" muted loop playsinline preload="none"></video><span class="snd">🔊 <span>Tap for sound</span></span></div>
@@ -1937,8 +2059,8 @@ html.in .r-us{display:none!important}
           <div class="screen" role="button" tabindex="0" aria-label="Play SOLA fridge restock with sound"><video src="../media/n10.mp4" poster="../media/n10.jpg" muted loop playsinline preload="none"></video><span class="snd">🔊 <span>Tap for sound</span></span></div>
           <div class="meta"><div class="slate"><span>17 · Trend</span><span>0:12</span></div>
           <h3>SOLA · fridge restock ASMR</h3>
-          <div class="tags"><span class="tag">Faceless</span><span class="tag">TikTok Shop</span></div>
-          <p class="why">The restock trend TikTok Shop buyers scroll for. No creator, so it's the cheapest format to make in volume.</p></div>
+          <div class="tags"><span class="tag">Faceless</span><span class="tag"><span class="r-us">TikTok Shop</span><span class="r-in">Reels</span></span></div>
+          <p class="why"><span class="r-us">The restock trend TikTok Shop buyers scroll for.</span><span class="r-in">The restock trend Reels viewers stop for.</span> No creator, so it's the cheapest format to make in volume.</p></div>
         </article>
         <article class="card" data-c="beauty film">
           <div class="screen" role="button" tabindex="0" aria-label="Play SOLÉ vitamin C serum spot"><video src="../media/p1.mp4" poster="../media/p1.jpg" muted loop playsinline preload="none"></video></div>
@@ -1966,7 +2088,7 @@ html.in .r-us{display:none!important}
           <div class="meta"><div class="slate"><span>21 · Spot</span><span>0:12</span></div>
           <h3>GLAZE · lip gloss spot</h3>
           <div class="tags"><span class="tag">Commercial</span><span class="tag">Gen Z</span></div>
-          <p class="why">Bubbles, shine and a playful pour, made for a younger beauty buyer on TikTok and Reels.</p></div>
+          <p class="why">Bubbles, shine and a playful pour, made for a younger beauty buyer on <span class="r-us">TikTok and Reels.</span><span class="r-in">Instagram Reels.</span></p></div>
         </article>
         <article class="card" data-c="beauty film">
           <div class="screen" role="button" tabindex="0" aria-label="Play VELURA hair oil spot"><video src="../media/p5.mp4" poster="../media/p5.jpg" muted loop playsinline preload="none"></video></div>
@@ -2032,7 +2154,7 @@ html.in .r-us{display:none!important}
       <div class="cw" id="clients">
         <div class="cw-head">
           <div><p class="label reveal">Client work</p><h3 class="reveal d1">Real clients. Real faces. <span class="hl">Real ads.</span></h3></div>
-          <p class="reveal d2">The reel above is sample work, made to show the range. These five were made for paying clients, including two AI-avatar films of a real insurance agent, in Tamil, and the anthem film for the VROOM 2026 rally. Tap any film to watch.</p>
+          <p class="reveal d2"><span class="r-us">The reel above is sample work, made to show the range. </span>These five were made for paying clients, including two AI-avatar films of a real insurance agent, in Tamil, and the anthem film for the VROOM 2026 rally. Tap any film to watch.<span class="r-in"> The sample films below show the full range.</span></p>
         </div>
         <div class="cw-row">
           <figure class="cw-item reveal"><div class="phone"><div class="screen cw-local" role="button" tabindex="0" aria-label="Play the Galaxy Health Insurance agent film with sound"><video src="../media/ins1.mp4" poster="../media/ins1.jpg" playsinline preload="none"></video><span class="cl-tag">AI AVATAR · TAMIL</span><span class="play"><svg width="16" height="16" viewBox="0 0 14 14"><path d="M3.5 1.8v10.4L12 7z" fill="currentColor"/></svg></span><span class="cw-dur">0:28</span></div></div><figcaption><b>Galaxy Health Insurance agent</b><span>"Your gold is safe in a locker. Is your health?"</span></figcaption></figure>
@@ -2049,6 +2171,19 @@ html.in .r-us{display:none!important}
       </div>
     </div>
   </section>
+
+  <script>
+  /* v2: visitors in India see the real Indian client work before the sample films */
+  (function(){
+    if(!document.documentElement.classList.contains('in'))return;
+    var cw=document.getElementById('clients'),work=document.getElementById('work');
+    if(!cw||!work)return;
+    var sec=document.createElement('section');sec.id='clients-in';sec.style.paddingTop='0';
+    var wrap=document.createElement('div');wrap.className='wrap';
+    cw.style.marginTop='0';wrap.appendChild(cw);sec.appendChild(wrap);
+    work.parentNode.insertBefore(sec,work);
+  })();
+  </script>
 
   <!-- 6 · HOOK TEST -->
   <section id="hooks" class="hookband">
@@ -2186,7 +2321,7 @@ html.in .r-us{display:none!important}
       <div class="fit2">
         <div class="fit2-col yes reveal">
           <p class="fit2-h"><span class="fit2-badge" aria-hidden="true">✓</span>A good fit</p>
-          <div class="fit2-grid"><div class="ft"><span class="ft-i" aria-hidden="true"><span class="r-us">📣</span><span class="r-in">📦</span></span><b><span class="r-us">You already run ads</span><span class="r-in">You have a product to show</span></b><small><span class="r-us">On Facebook or Instagram, selling something worth $100+</span><span class="r-in">And you run ads, or are about to</span></small></div><div class="ft"><span class="ft-i" aria-hidden="true">🤳</span><b>Someone can hold it up</b><small>A product a person can show and talk about on camera</small></div><div class="ft"><span class="ft-i" aria-hidden="true">🔁</span><b>You want new ads every month</b><small>Not one big hero video</small></div><div class="ft"><span class="ft-i" aria-hidden="true">⚡</span><b>You can say yes or no in a day</b><small>On scripts, so nothing waits</small></div></div>
+          <div class="fit2-grid"><div class="ft"><span class="ft-i" aria-hidden="true"><span class="r-us">📣</span><span class="r-in">📦</span></span><b><span class="r-us">You already run ads</span><span class="r-in">You have a product to show</span></b><small><span class="r-us">On Facebook or Instagram, every month</span><span class="r-in">And you run ads, or are about to</span></small></div><div class="ft"><span class="ft-i" aria-hidden="true">🤳</span><b>Someone can hold it up</b><small>A product a person can show and talk about on camera</small></div><div class="ft"><span class="ft-i" aria-hidden="true">🔁</span><b>You want new ads every month</b><small>Not one big hero video</small></div><div class="ft"><span class="ft-i" aria-hidden="true">⚡</span><b>You can say yes or no in a day</b><small>On scripts, so nothing waits</small></div></div>
         </div>
         <div class="fit2-col no reveal d1">
           <p class="fit2-h"><span class="fit2-badge" aria-hidden="true">✕</span>Not a fit, yet</p>
@@ -2202,7 +2337,7 @@ html.in .r-us{display:none!important}
       <div class="wrap center">
         <p class="label reveal">Start here</p>
         <h2 class="reveal d1">See your ad first. <span class="hl">Then</span> pick your pace.</h2>
-        <p class="lede reveal d2">A watermarked preview of your own product in an ad, before you spend a <span class="r-us">dollar</span><span class="r-in">rupee</span>. Like it, and it becomes the first ad of your first batch.</p>
+        <p class="lede reveal d2">A watermarked preview of your own product in an ad, before you spend a <span class="r-us">dollar</span><span class="r-in">rupee</span>. <span class="r-us">Like it, and it becomes the first ad of your first batch.</span><span class="r-in">Like it, and it becomes the first film of your first month.</span></p>
 
         <div class="spec reveal d2" id="free">
           <span class="sticker"><span><b>Free</b>48 hours</span></span>
@@ -2248,6 +2383,7 @@ html.in .r-us{display:none!important}
         <div class="tiers r-us">
           <div class="tier reveal">
             <span class="k">Test batch</span>
+            <p class="want"><small>Pick this if you say</small>“I want to see if AI ads work for my brand.”</p>
             <div class="anchor"><span class="anc-k">If you hired creators for these 8 ads</span><span class="anc-v"><s>$2,400+</s><span class="save">$1,400+ back in your ad budget</span></span></div>
             <div class="price"><b data-from="2400" data-cur="$">$1,000</b><span>one-off</span></div>
             <p class="equiv">8 ads for about the price of 3 creator videos.</p>
@@ -2265,6 +2401,7 @@ html.in .r-us{display:none!important}
           <div class="tier feat reveal d1">
             <span class="ribbon">For brands spending $10K+/mo on ads</span>
             <span class="k">Growth</span>
+            <p class="want"><small>Pick this if you say</small>“My ads get tired faster than I can replace them.”</p>
             <div class="anchor"><span class="anc-k">If you hired creators and a studio for this</span><span class="anc-v"><s>$24,800+</s><span class="save">$22,000+ a month back in your ad budget</span></span></div>
             <div class="price"><b data-from="24800" data-cur="$">$2,500</b><span>/ month</span></div>
             <p class="equiv">16 ads + a commercial for about the price of 8 creator videos.</p>
@@ -2281,6 +2418,7 @@ html.in .r-us{display:none!important}
           </div>
           <div class="tier reveal d2">
             <span class="k">Scale</span>
+            <p class="want"><small>Pick this if you say</small>“I spend big on ads and need new ones every week.”</p>
             <div class="anchor"><span class="anc-k">If you hired creators and a studio for this</span><span class="anc-v"><s>$49,000+</s><span class="save">$44,000+ a month back in your ad budget</span></span></div>
             <div class="price"><b data-from="49000" data-cur="$">$5,000</b><span>/ month</span></div>
             <p class="equiv">A month of ads for a quarter of one studio shoot.</p>
@@ -2299,6 +2437,7 @@ html.in .r-us{display:none!important}
         <div class="tiers r-in">
           <div class="tier reveal">
             <span class="k">Starter</span>
+            <p class="want"><small>Pick this if you say</small>“I want to try AI films without a big spend.”</p>
             <div class="anchor"><span class="anc-k">If you hired creators for these 2 films</span><span class="anc-v"><s>₹10,000–30,000</s><span class="save">Up to ₹21,000 a month back in your ad budget</span></span></div>
             <div class="price"><b data-from="20000" data-cur="₹">₹9,000</b><span>/ month</span></div>
             <p class="equiv">2 films for what 1 creator video costs.</p>
@@ -2315,6 +2454,7 @@ html.in .r-us{display:none!important}
           <div class="tier feat reveal d1">
             <span class="ribbon">Recommended</span>
             <span class="k">Growth</span>
+            <p class="want"><small>Pick this if you say</small>“I want a fresh film on my page every week.”</p>
             <div class="anchor"><span class="anc-k">If you hired creators for these 4 films</span><span class="anc-v"><s>₹20,000–60,000</s><span class="save">Up to ₹44,000 a month back in your ad budget</span></span></div>
             <div class="price"><b data-from="40000" data-cur="₹">₹16,000</b><span>/ month</span></div>
             <p class="equiv">4 films for what 1–2 creator videos cost.</p>
@@ -2330,6 +2470,7 @@ html.in .r-us{display:none!important}
           </div>
           <div class="tier reveal d2">
             <span class="k">Scale</span>
+            <p class="want"><small>Pick this if you say</small>“I run ads all year, through every sale and festival.”</p>
             <div class="anchor"><span class="anc-k">If you hired creators for these 8 films</span><span class="anc-v"><s>₹40,000–1.2 lakh</s><span class="save">Up to ₹88,000 a month back in your ad budget</span></span></div>
             <div class="price"><b data-from="80000" data-cur="₹">₹32,000</b><span>/ month</span></div>
             <p class="equiv">8 films for what 2–3 creator videos cost.</p>
@@ -2402,14 +2543,15 @@ html.in .r-us{display:none!important}
         <div class="reveal d1">
           <details class="r-us"><summary>What happens after the sample ad?<span class="pm" aria-hidden="true">+</span></summary><p>If you like it, it becomes ad #1 of your Test batch: the clean file, four openings and every size. I make seven more from the same strategy in seven working days. If you don't, that's the end of it. No invoice, no chasing.</p></details>
           <details class="r-in"><summary>What happens after the sample film?<span class="pm" aria-hidden="true">+</span></summary><p>If you like it, it becomes film #1 of your first month: the clean file in every size, with a caption line. If you don't, that's the end of it. No invoice, no chasing.</p></details>
-          <details><summary>Why is the preview watermarked?<span class="pm" aria-hidden="true">+</span></summary><p>So it stays a preview. The clean file and every format come with your first batch, and the preview is part of that batch, so nothing you liked is wasted.</p></details>
+          <details><summary>Why is the preview watermarked?<span class="pm" aria-hidden="true">+</span></summary><p>So it stays a preview. <span class="r-us">The clean file and every format come with your first batch, and the preview is part of that batch, so nothing you liked is wasted.</span><span class="r-in">The clean file and every size come with your first month, and the preview counts as film #1, so nothing you liked is wasted.</span></p></details>
           <details><summary>If we stop, who owns the AI creator?<span class="pm" aria-hidden="true">+</span></summary><p>You do. Every ad and the creator's reference images are yours to keep. Nothing is held back if we stop working together.</p></details>
           <details><summary>Will it look like AI?<span class="pm" aria-hidden="true">+</span></summary><p>That's the bar I work to. Your product, the creator and the location are locked as references, every take is checked frame by frame, and anything that wouldn't pass in a real edit is remade before you see it.</p></details>
+          <details><summary>Why not just use an AI tool, or a cheaper editor?<span class="pm" aria-hidden="true">+</span></summary><p>You can, and for some brands that's enough. An AI tool gives you clips: you still write the scripts, spot the mistakes, and decide what to make next. An editor needs your footage and a brief. With me, you send one product link. I write the scripts from what's already selling in your market, make each ad with different openings to test, check every frame, and once they're live, tell you which ones to make more of. You're paying for the thinking, not just the video.</p></details>
           <details><summary>Is the product in the ad really my product?<span class="pm" aria-hidden="true">+</span></summary><p>Yes. I build from your product photos and keep the label exact. The person on screen is AI; the bottle, jar or tub is exactly what you sell. An ad that flatters a product into something it isn't is a refund waiting to happen.</p></details>
           <details><summary><span>Can AI-made ads run on Facebook, Instagram<span class="r-us">, TikTok</span> and YouTube?</span><span class="pm" aria-hidden="true">+</span></summary><p>Yes. Each platform has its own label for AI-generated content, and I flag every ad so you can apply it. I never use a real person's likeness and never write fake reviews.</p></details>
           <details><summary>Who owns the ads?<span class="pm" aria-hidden="true">+</span></summary><p>You do. Every file is yours to run anywhere, for as long as you like. No extra fees, and nothing is held back if we stop working together.</p></details>
           <details><summary>What do you need from me?<span class="pm" aria-hidden="true">+</span></summary><p>Your product page or a few product photos, your best-performing ad if you have one, and a yes or no on scripts within a day. No shoot, and no samples to ship.</p></details>
-          <details><summary>Can you promise results?<span class="pm" aria-hidden="true">+</span></summary><p>Nobody honest can. What I promise is the process: ads built on formats already working in your category, enough different openings for Facebook and TikTok to find a winner, and a next batch built from what your own numbers say.</p></details>
+          <details><summary>Can you promise results?<span class="pm" aria-hidden="true">+</span></summary><p>Nobody honest can. What I promise is the process: ads built on formats already working in your category, enough different openings for Facebook and <span class="r-us">TikTok</span><span class="r-in">Instagram</span> to find a winner, and a next batch built from what your own numbers say.</p></details>
           <details><summary>Which products work best?<span class="pm" aria-hidden="true">+</span></summary><p>Supplements, skincare, haircare, drinks, fitness, and anything a person can hold up and talk about. AI is weaker when someone has to use a product with precise hand movements. If that's yours, I'll say so up front.</p></details>
           <details class="r-us"><summary>How do we work across time zones?<span class="pm" aria-hidden="true">+</span></summary><p>Mostly by email, so nothing waits on time zones. When we need a call, we book it in your working hours.</p></details>
           <details class="r-us"><summary>How do I pay?<span class="pm" aria-hidden="true">+</span></summary><p>Invoiced in US dollars before each batch starts. Monthly plans run month to month, with no contract and no lock-in.</p></details>
@@ -2426,7 +2568,7 @@ html.in .r-us{display:none!important}
       <div class="final">
         <p class="label">Your move</p>
         <h2>One product link.<br>Your ad, previewed in <span class="hl">48 hours.</span></h2>
-        <p class="lede">No call, no contract. Like the preview, and it becomes the first ad of your first batch. If not, you've lost a minute.</p>
+        <p class="lede">No call, no contract. Like the preview, and it becomes <span class="r-us">the first ad of your first batch</span><span class="r-in">the first film of your first month</span>. If not, you've lost a minute.</p>
         <div class="ctas">
           <a class="btn marker" href="mailto:hello@jothiswaroop.com?subject=Free%20sample%20ad" data-mail><span class="r-us">Email me your product link</span><span class="r-in">WhatsApp me your product link</span> <span class="arr">→</span></a>
         </div>
@@ -3054,6 +3196,48 @@ html.in .r-us{display:none!important}
     paBars.forEach(function(b){b.style.transform='scaleX('+b.getAttribute('data-w')+')'});
     paVals.forEach(function(v){v.style.opacity=1;if(!v.classList.contains('in-bar'))v.style.left='calc('+(+v.getAttribute('data-at')*100)+'% + 12px)'});
   }
+})();
+</script>
+
+<script>
+/* v2: AI's first try vs the ad you get */
+(function(){
+  var box=document.getElementById('chk');if(!box)return;
+  var A=document.getElementById('chkA'),B=document.getElementById('chkB'),ring=document.getElementById('chkRing'),flag=document.getElementById('chkFlag');
+  var vids=[A,B],loaded=false,inView=false,btns=box.querySelectorAll('.chk-snd');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function load(){if(loaded)return;loaded=true;vids.forEach(function(v){v.src=v.getAttribute('data-src')})}
+  function play(v){var p=v.play();if(p&&p.catch)p.catch(function(){})}
+  function tick(){
+    var t=A.currentTime||0,f='',r=false;
+    if(t<10.2){f="Nobody's holding the bottle";r=true}
+    else if(t>=10.7&&t<12.6){f="Now the bottle's gone";}
+    ring.classList.toggle('on',r);
+    if(f)flag.textContent=f;
+    flag.classList.toggle('on',!!f);
+  }
+  tick();
+  var last=0;
+  A.addEventListener('timeupdate',function(){
+    if(A.currentTime<last-1){try{B.currentTime=A.currentTime}catch(e){}}
+    last=A.currentTime;tick();
+  });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){
+      inView=e.isIntersecting;
+      if(inView){load();if(!reduce){vids.forEach(play)}}
+      else{vids.forEach(function(v){v.pause()})}
+    })},{threshold:.3}).observe(box);
+  }else{load()}
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var v=document.getElementById(b.getAttribute('data-for')),turnOn=v.muted||v.paused;
+    vids.forEach(function(x){x.muted=true});
+    btns.forEach(function(x){x.setAttribute('aria-pressed','false');x.textContent='🔊 Sound'});
+    if(turnOn){
+      load();v.muted=false;b.setAttribute('aria-pressed','true');b.textContent='🔇 Mute';
+      vids.forEach(play);
+    }
+  })});
 })();
 </script>
 </body>
