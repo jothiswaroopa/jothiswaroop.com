@@ -15,6 +15,7 @@ export default function Footer() {
           <div className="md:col-span-5">
             <p className="display text-2xl">{site.name}</p>
             <p className="mt-1">{site.role}</p>
+            <p className="mt-1"><Link href="/chennai/" className={link}>{footer.areas}</Link></p>
             <p className="mt-8 max-w-sm">{notes.optin}</p>
             <div className="mt-3 max-w-sm"><NewsletterForm /></div>
           </div>

@@ -4,7 +4,7 @@ import BackLink from "@/components/BackLink";
 import Button from "@/components/Button";
 import Burn from "@/components/sections/Burn";
 import Method from "@/components/sections/Method";
-import { site } from "@/lib/content";
+import { site, schemaAreas } from "@/lib/content";
 import Icon from "@/components/Icon";
 
 export const metadata = {
@@ -104,7 +104,9 @@ export default function ServicesPage() {
       name: "Jothi Swaroop — Performance marketing & AI systems",
       url: `${base}/services/`,
       founder: { "@type": "Person", name: site.name, url: `${base}/about/` },
-      areaServed: ["IN", "GB", "US"],
+      areaServed: schemaAreas,
+      hasMap: site.google.profile,
+      sameAs: [site.google.profile],
       telephone: site.phone,
       address: { "@type": "PostalAddress", addressLocality: "Chennai", addressRegion: "Tamil Nadu", addressCountry: "IN" },
       hasOfferCatalog: { "@type": "OfferCatalog", name: "Services", itemListElement: SERVICES.map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s.name, description: s.lead, url: `${base}/services/#${s.id}` } })) },
@@ -123,6 +125,10 @@ export default function ServicesPage() {
         <h1 className="mt-6 max-w-4xl text-[clamp(2.5rem,6vw,5.5rem)] leading-[1.02]">Ads that bring customers. Systems that keep them.</h1>
         <p className="mt-6 max-w-2xl text-xl leading-relaxed text-ink">
           Digital marketing from Chennai: Meta ads, AI ad films, WhatsApp automation and AI receptionists, websites and search — for founder-led businesses in the United Kingdom, the United States, Canada, Australia and India. Every service below links to the work it produced, and <Link href="/pricing/" className="underline-slide text-ink">the prices are public</Link>.
+        </p>
+
+        <p className="mt-4 max-w-2xl text-[0.9375rem] text-ink">
+          In Chennai? <Link href="/chennai/digital-marketing/" className="font-semibold underline">Digital marketing</Link>, <Link href="/chennai/lead-generation/" className="font-semibold underline">lead generation</Link>, <Link href="/chennai/ai-automation/" className="font-semibold underline">AI automation</Link> and <Link href="/chennai/ai-video-ads/" className="font-semibold underline">AI video ads</Link> in Chennai.
         </p>
 
         <nav aria-label="Services" className="mt-10 flex flex-wrap gap-2">

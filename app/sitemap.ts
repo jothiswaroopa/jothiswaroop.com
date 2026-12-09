@@ -4,6 +4,7 @@ import { existsSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { cases } from "@/lib/content";
 import { getAllPosts } from "@/lib/blog";
+import { localPages } from "@/lib/local";
 
 export const dynamic = "force-static";
 
@@ -83,6 +84,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // A hand-built static page (public/creative-lab/), indexed since 26 Nov 2026. /creative-lab/india/ is its rupee-only
     // copy for Indian links and stays noindex: the main page already switches to rupees for Indian visitors.
     page("/creative-lab/", "public/creative-lab/index.html", "monthly", 0.8),
+    // Chennai service pages (9 Dec 2026), the ones meant to rank for local service searches.
+    page("/chennai/", "app/chennai/page.tsx", "monthly", 0.9),
+    ...localPages.map((p) => page(`/chennai/${p.slug}/`, "app/chennai/[service]/page.tsx", "monthly", 0.9)),
   ];
   const caseChanged = changed("app/work/[slug]/page.tsx");
   for (const c of cases.filter((c) => !c.placeholder)) {

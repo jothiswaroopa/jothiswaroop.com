@@ -6,7 +6,7 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import NavTracker from "@/components/NavTracker";
 import SectionLabels from "@/components/SectionLabels";
-import { site, hero } from "@/lib/content";
+import { site, hero, schemaAreas } from "@/lib/content";
 import ChromeGate from "@/components/ChromeGate";
 import MotionProvider from "@/components/motion/MotionProvider";
 
@@ -115,8 +115,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             knowsAbout: ["Meta Ads", "AI video ads", "Lead generation", "WhatsApp automation", "AI agents", "n8n", "Generative engine optimisation", "Performance marketing"],
             award: ["Prompt Engineering Champion 2025", "Tamil Nadu Digital Summit award 2026", "Official Digital Partner, VROOM 2026"],
             performerIn: { "@type": "EducationEvent", name: "The Importance of Digital Marketing & AI Automation", description: "Seminar for 60+ entrepreneurs at a business networking meeting", location: { "@type": "Place", name: "Salem, Tamil Nadu, India" }, startDate: "2025-07" },
-            areaServed: ["IN", "GB", "US"],
-            worksFor: { "@type": "ProfessionalService", name: "Jothi Swaroop — Performance marketing & AI systems", url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://jothiswaroop.com"}/services/`, telephone: site.phone, address: { "@type": "PostalAddress", addressLocality: "Chennai", addressRegion: "Tamil Nadu", addressCountry: "IN" } },
+            areaServed: schemaAreas,
+            worksFor: { "@type": "ProfessionalService", name: "Jothi Swaroop — Performance marketing & AI systems", url: `${process.env.NEXT_PUBLIC_SITE_URL ?? "https://jothiswaroop.com"}/services/`, telephone: site.phone, address: { "@type": "PostalAddress", addressLocality: "Chennai", addressRegion: "Tamil Nadu", addressCountry: "IN" }, areaServed: schemaAreas, hasMap: site.google.profile, sameAs: [site.google.profile] },
           }) }}
         />
         {/* Cloudflare Web Analytics — cookieless, no consent banner needed; loads after everything else.

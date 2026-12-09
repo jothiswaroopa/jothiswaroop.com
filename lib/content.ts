@@ -18,6 +18,9 @@ export const site = {
   calendar: "https://cal.com/jothi-swaroop-ccbqmw/30min", // Cal.com · 30 min
   email: "hello@jothiswaroop.com",
   google: { profile: "https://g.page/r/CQtFDN_FGbUgEBM", review: "https://g.page/r/CQtFDN_FGbUgEBM/review" }, // Google Business Profile (verified 2026-09-21)
+  // The Google Business Profile's service areas (set 26 Nov 2026), named the same way here so the site and the
+  // profile agree on where the business works. The profile is a service-area business: no street address, by design.
+  areas: ["West Mambalam", "T. Nagar", "Ashok Nagar", "Kodambakkam", "K. K. Nagar", "Vadapalani", "Saidapet", "Nungambakkam", "Guindy", "Mylapore", "Virugambakkam", "Valasaravakkam"],
   socials: {
     instagram: "https://instagram.com/jothi.swaroop_",
     linkedin: "https://www.linkedin.com/in/jothiswaroop",
@@ -1257,4 +1260,9 @@ export const notes = {
 export const footer = {
   line: "Results that introduce the next client.",
   built: "Designed, written and built by Jothi Swaroop in Chennai.",
+  // Same wording as the Google Business Profile description, which opens "…in Chennai, serving West Mambalam, T. Nagar…".
+  areas: "Chennai: serving West Mambalam, T. Nagar, Ashok Nagar, Kodambakkam and across the city.",
 };
+
+/** schema.org areaServed: the countries the work reaches, plus the city and the profile's service areas. */
+export const schemaAreas = ["IN", "GB", "US", { "@type": "City", name: "Chennai" }, ...site.areas.map((a) => ({ "@type": "Place", name: `${a}, Chennai` }))];

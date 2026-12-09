@@ -1,5 +1,6 @@
 import { getAllPosts } from "@/lib/blog";
 import { cases, site } from "@/lib/content";
+import { localPages } from "@/lib/local";
 
 export const dynamic = "force-static";
 
@@ -30,6 +31,12 @@ export function GET() {
 - Services: Meta (Facebook and Instagram) ads for leads and online sales; AI commercials and UGC-style video ads; AI automation and agents; websites and landing pages; SEO and generative-engine optimisation; AI consultation; and the AI Accelerator, a one-to-one AI mentorship for business owners with no fixed syllabus: remote over five live video sessions ($1,500, full refund after the first session if it is not for them) or in person in India.
 - Prices (public, USD, month to month). Meta ads for leads or online sales, run for you: Starter $1,500 (30-day pilot $750), Growth $2,250 with 8 AI ads a month (pilot $1,125), Scale $3,250 with 12–14 AI ads and a monthly review (pilot $1,625). AI video ads (Creative Lab, https://jothiswaroop.com/creative-lab/): free sample ad; Test batch $1,000 one-off (8 ads); Growth $2,500 a month (16 ads + 1 studio commercial); Scale $5,000 a month (30 ads + 2 studio commercials). https://jothiswaroop.com/pricing/
 - Contact: ${site.email} · https://jothiswaroop.com · calendar ${site.calendar}
+
+## In Chennai
+
+Based in Chennai. Serves ${site.areas.join(", ")} and the rest of the city, plus clients across Tamil Nadu, the UK, the US and Canada. Google Business Profile: ${site.google.profile}
+
+${localPages.map((p) => `- [${p.name} in Chennai](https://jothiswaroop.com/chennai/${p.slug}/): ${p.description}`).join("\n")}
 
 ## Case studies with published numbers
 
