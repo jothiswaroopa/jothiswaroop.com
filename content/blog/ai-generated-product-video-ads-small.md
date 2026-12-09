@@ -78,4 +78,4 @@ The better version of this, right now, is a hybrid cutdown: 6–10 seconds of AI
 
 ## Where this touches my work
 
-I judge these tools the same way I judge ad accounts — by what the receipts actually show, not by the best clip in a reel. If you want a second pair of eyes on whether your current creative mix is spending too much on the parts AI can't yet do well, [how I work with founders](/#services) is a reasonable place to start.
+I judge these tools the same way I judge ad accounts — by what the receipts actually show, not by the best clip in a reel. If you'd rather see where the line falls on your own product, [Creative Lab](/creative-lab/) is where I make AI video ads, creator-style and studio-look, and it starts with a free sample so you can judge the result before anything else.
