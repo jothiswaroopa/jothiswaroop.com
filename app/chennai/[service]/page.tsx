@@ -4,7 +4,7 @@ import BackLink from "@/components/BackLink";
 import Button from "@/components/Button";
 import Icon from "@/components/Icon";
 import { site, schemaAreas } from "@/lib/content";
-import { localPages } from "@/lib/local";
+import { localPages, localUpdated, localAuthor } from "@/lib/local";
 
 /** One Chennai service page per entry in lib/local.ts. Static: every page is built at export time. */
 export const dynamicParams = false;
@@ -54,6 +54,17 @@ export default async function ChennaiServicePage({ params }: { params: Promise<{
         founder: { "@type": "Person", name: site.name, url: `${BASE}/about/` },
       },
     },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: p.title,
+      url,
+      dateModified: localUpdated,
+      inLanguage: "en-IN",
+      author: { "@type": "Person", name: localAuthor.name, url: `${BASE}/about/` },
+      about: { "@type": "Service", name: `${p.serviceType} in Chennai` },
+      ...(p.sources ? { citation: p.sources.map((x) => ({ "@type": "CreativeWork", name: x.t, url: x.h, publisher: x.publisher })) } : {}),
+    },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: p.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
     {
       "@context": "https://schema.org",
@@ -77,13 +88,16 @@ export default async function ChennaiServicePage({ params }: { params: Promise<{
         <p className="label mt-6"><Link href="/chennai/" className="underline">Chennai</Link> · {p.name}</p>
         <h1 className="mt-4 max-w-4xl text-[clamp(2.25rem,5.5vw,5rem)] leading-[1.03]">{p.h1}</h1>
         <p className="mt-6 max-w-3xl text-xl leading-relaxed text-ink">{p.answer}</p>
+        <p className="mt-4 text-sm text-ink">
+          By <Link href="/about/" className="underline">{localAuthor.name}</Link> · Updated <time dateTime={localUpdated}>{new Date(localUpdated + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time>
+        </p>
 
         <div className="mt-8 flex flex-wrap gap-3">
           <Button href={`/audit/?s=chennai-${p.slug}`}>Free 10-minute audit</Button>
           <Button href={`https://wa.me/${site.whatsapp}`} variant="ghost">WhatsApp</Button>
         </div>
 
-        <ul className="mt-14 grid gap-px border hairline bg-line sm:grid-cols-2 lg:grid-cols-4" aria-label="Results">
+        <ul className={`mt-14 grid gap-px border hairline bg-line ${p.proof.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2 lg:grid-cols-4"}`} aria-label="Results">
           {p.proof.map((x) => (
             <li key={x.label} className="bg-stock p-6">
               <p className="display tnum text-[clamp(2rem,3.5vw,3rem)] leading-none">{x.value}</p>
@@ -93,6 +107,11 @@ export default async function ChennaiServicePage({ params }: { params: Promise<{
             </li>
           ))}
         </ul>
+
+        <figure className="mt-14 max-w-3xl border-l-2 border-signal pl-6">
+          <blockquote className="display text-[clamp(1.35rem,2.2vw,1.85rem)] leading-snug">&ldquo;{p.quote.text}&rdquo;</blockquote>
+          <figcaption className="mt-3 text-[0.9375rem] text-ink">{p.quote.name}, {p.quote.role}</figcaption>
+        </figure>
 
         <div className="mt-16 divide-y hairline border-t hairline">
           {p.sections.map((s) => (
@@ -124,6 +143,22 @@ export default async function ChennaiServicePage({ params }: { params: Promise<{
               </div>
             ))}
           </div>
+        </div>
+
+        {p.sources && (
+          <div className="mt-16 border-t hairline pt-10">
+            <h2 className="text-[clamp(1.35rem,2vw,1.75rem)] leading-tight">Sources</h2>
+            <ul className="mt-4 space-y-2 text-[0.9375rem] text-ink">
+              {p.sources.map((x) => <li key={x.h}><a href={x.h} className="underline" target="_blank" rel="noreferrer">{x.t}</a>, {x.publisher}</li>)}
+            </ul>
+          </div>
+        )}
+
+        <div className="mt-16 border-t hairline pt-10">
+          <h2 className="text-[clamp(1.35rem,2vw,1.75rem)] leading-tight">About the author</h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-ink">
+            <Link href="/about/" className="font-semibold underline">{localAuthor.name}</Link> is a performance marketer and AI-systems builder based in Chennai. {localAuthor.credentials}. Every ad figure on this page comes from a case study on this site, with the Ads Manager screenshot it was counted from.
+          </p>
         </div>
 
         <nav aria-label="Related" className="mt-16 flex flex-wrap gap-x-6 gap-y-3 border-t hairline pt-10">

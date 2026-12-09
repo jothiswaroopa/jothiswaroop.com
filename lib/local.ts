@@ -22,6 +22,19 @@ export type LocalPage = {
   sections: { h: string; p: string[] }[];
   faqs: { q: string; a: string }[];
   links: { t: string; h: string }[];
+  // A client's own words, verbatim from lib/content.ts videoTestimonials (each has a video on the site).
+  quote: { text: string; name: string; role: string };
+  // Outside sources for any claim that isn't Jothi's own data.
+  sources?: { t: string; h: string; publisher: string }[];
+};
+
+/** When these pages last changed in substance. Shown on the page and used as dateModified. */
+export const localUpdated = "2026-12-09";
+
+/** Who wrote the pages and why they're worth trusting: facts already published in llms.txt. */
+export const localAuthor = {
+  name: "Jothi Swaroop",
+  credentials: "MBA in Finance and Marketing (Distinction) · Tamil Nadu Digital Summit award 2026 · Prompt Engineering Champion 2025 · Official Digital Partner, VROOM 2026",
 };
 
 export const localPages: LocalPage[] = [
@@ -76,6 +89,7 @@ export const localPages: LocalPage[] = [
       { t: "AI video ads in Chennai", h: "/chennai/ai-video-ads/" },
       { t: "All case studies", h: "/work/" },
     ],
+    quote: { text: "Amazing, holistic deliverables — right from the registration to the promo videos to the social media throughout the entire programme.", name: "Kala Praveen", role: "Architect, Cynosure Architects, Chennai" },
   },
   {
     slug: "lead-generation",
@@ -127,6 +141,7 @@ export const localPages: LocalPage[] = [
       { t: "AI automation for the follow-up", h: "/chennai/ai-automation/" },
       { t: "Free 10-minute audit", h: "/audit/" },
     ],
+    quote: { text: "I had meetings with other agencies also. I never got to this stage, but Swaroop did. The response is very good — I never expected such a response.", name: "Sriram", role: "Executive Director, Sathyam Labels, Tirupur" },
   },
   {
     slug: "ai-automation",
@@ -178,6 +193,7 @@ export const localPages: LocalPage[] = [
       { t: "Why clinics lose patients after hours", h: "/blog/dental-clinic-missed-calls-after-hours/" },
       { t: "The AI Accelerator", h: "/pricing/#accelerator" },
     ],
+    quote: { text: "Frankly speaking, I am not that tech savvy. I was not sure where to start. Jothi Swaroop designed a course content specifically for me — now I am very confident of using AI tools.", name: "D Balaji", role: "Centralised AC design, BSHIP Chennai Tycoons" },
   },
   {
     slug: "ai-video-ads",
@@ -199,6 +215,7 @@ export const localPages: LocalPage[] = [
         p: [
           "AI UGC: a creator-style video where a person on camera holds the product and talks about it, the format brands buy most for Instagram and Facebook because it reads like a recommendation. And the AI commercial: a finished short film with product shots, sound design and a cut for Reels and Shorts.",
           "Both start from the photos you already have. No creator to brief, no samples to ship, and a new face and script for every test, so a brand can run five UGC angles for the cost of one creator video.",
+          "Why volume matters: Meta now says creative diversification, not niche targeting, is the best lever to find the most relevant audiences. In Meta's words the creative now does much of the targeting: different hooks, messages and visuals find different buyers.",
         ],
       },
       {
@@ -220,6 +237,11 @@ export const localPages: LocalPage[] = [
       { t: "AI UGC ads: the benefits and the line", h: "/blog/ai-ugc-ads-benefits-limits/" },
       { t: "Digital marketing in Chennai", h: "/chennai/digital-marketing/" },
       { t: "Lead generation in Chennai", h: "/chennai/lead-generation/" },
+    ],
+    quote: { text: "They did posters, email automation, AI videos — all our sponsors enjoyed the AI videos. All the big brands were very appreciative.", name: "VROOM 2026 organising committee", role: "B-SHIP Chennai Tycoons · Vysya Rally of Our Madras" },
+    sources: [
+      { t: "The Creative Advantage: Diversification with Meta Andromeda", h: "https://business.meta.com/news/the-creative-advantage-unlocking-the-power-of-diversification-with-meta-andromeda/", publisher: "Meta for Business" },
+      { t: "Guidelines for Responsible Labelling of Synthetically Generated Content in Advertising (press release)", h: "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf", publisher: "Advertising Standards Council of India" },
     ],
   },
 ];
