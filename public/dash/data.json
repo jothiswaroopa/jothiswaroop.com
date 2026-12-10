@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-09T07:49:28.436Z",
+  "generatedAt": "2026-12-10T11:27:15.002Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-11-09",
-      "end": "2026-12-07"
+      "start": "2026-11-10",
+      "end": "2026-12-08"
     },
     "totals": {
       "clicks": 10,
-      "impressions": 331,
-      "ctr": 0.030211480362537766,
-      "position": 18.3202416918429
+      "impressions": 324,
+      "ctr": 0.030864197530864196,
+      "position": 18.280864197530864
     },
     "previous": {
       "clicks": 26,
-      "impressions": 170,
-      "ctr": 0.15294117647058825,
-      "position": 12.988235294117647
+      "impressions": 175,
+      "ctr": 0.14857142857142858,
+      "position": 13.297142857142857
     },
     "daily": [
       {
@@ -704,9 +704,9 @@
       {
         "key": "how to get an events business recommended by ai search",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 58.75
+        "position": 65
       },
       {
         "key": "how to get recommended by ai search engines",
@@ -812,36 +812,22 @@
         "impressions": 2,
         "ctr": 0,
         "position": 71
-      },
-      {
-        "key": "tharunis jewellery",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 30
-      },
-      {
-        "key": "what criteria should i consider when choosing an ai search provider for my business?",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 11
       }
     ],
     "pages": [
       {
         "key": "https://jothiswaroop.com/",
         "clicks": 9,
-        "impressions": 91,
-        "ctr": 0.0989010989010989,
-        "position": 4.417582417582418
+        "impressions": 89,
+        "ctr": 0.10112359550561797,
+        "position": 4.460674157303371
       },
       {
         "key": "https://jothiswaroop.com/about/",
         "clicks": 1,
-        "impressions": 96,
-        "ctr": 0.010416666666666666,
-        "position": 12.15625
+        "impressions": 94,
+        "ctr": 0.010638297872340425,
+        "position": 12.308510638297872
       },
       {
         "key": "https://jothiswaroop.com/ai-ads/",
@@ -881,16 +867,16 @@
       {
         "key": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 14,
         "ctr": 0,
-        "position": 22.666666666666668
+        "position": 21.142857142857142
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
         "clicks": 0,
-        "impressions": 91,
+        "impressions": 88,
         "ctr": 0,
-        "position": 26.516483516483518
+        "position": 26.71590909090909
       },
       {
         "key": "https://jothiswaroop.com/blog/dental-clinic-missed-calls-after-hours/",
@@ -1021,18 +1007,18 @@
       {
         "key": "https://jothiswaroop.com/work/tharunis/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 15
+        "position": 12
       }
     ],
     "countries": [
       {
         "key": "ind",
         "clicks": 10,
-        "impressions": 141,
-        "ctr": 0.07092198581560284,
-        "position": 7.460992907801418
+        "impressions": 138,
+        "ctr": 0.07246376811594203,
+        "position": 7.369565217391305
       },
       {
         "key": "are",
@@ -1102,23 +1088,23 @@
       {
         "key": "DESKTOP",
         "clicks": 8,
-        "impressions": 229,
-        "ctr": 0.034934497816593885,
-        "position": 17.314410480349345
+        "impressions": 223,
+        "ctr": 0.03587443946188341,
+        "position": 17.282511210762333
       },
       {
         "key": "MOBILE",
         "clicks": 2,
-        "impressions": 102,
-        "ctr": 0.0196078431372549,
-        "position": 20.57843137254902
+        "impressions": 101,
+        "ctr": 0.019801980198019802,
+        "position": 20.485148514851485
       }
     ]
   },
   "cloudflare": {
     "range": {
-      "start": "2026-11-09",
-      "end": "2026-12-09"
+      "start": "2026-11-10",
+      "end": "2026-12-10"
     },
     "totals": {
       "views": 0,
@@ -1133,12 +1119,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1794096000000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1312,6 +1292,12 @@
         "Clicks": 0,
         "Date": "/Date(1796601600000)/",
         "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1796688000000)/",
+        "Impressions": 1
       }
     ],
     "queries": [
@@ -1451,8 +1437,8 @@
     ]
   },
   "coverage": {
-    "total": 29,
-    "ok": 29,
+    "total": 35,
+    "ok": 35,
     "broken": []
   },
   "blog": {
@@ -1483,7 +1469,7 @@
         "date": "2026-11-01",
         "lane": "guide",
         "segment": "video",
-        "words": 1191,
+        "words": 1194,
         "sources": 4
       },
       {
@@ -1577,16 +1563,16 @@
     }
   },
   "indexStatus": {
-    "checked": 29,
-    "indexed": 28,
-    "notIndexed": 1,
+    "checked": 35,
+    "indexed": 33,
+    "notIndexed": 2,
     "urls": [
       {
         "url": "https://jothiswaroop.com/",
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-12-08T02:39:40Z",
+        "lastCrawl": "2026-12-09T22:59:03Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
@@ -1614,8 +1600,8 @@
       {
         "url": "https://jothiswaroop.com/services/",
         "verdict": "NEUTRAL",
-        "coverage": "URL is unknown to Google",
-        "crawledAs": "",
+        "coverage": "Discovered - currently not indexed",
+        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
         "lastCrawl": null,
         "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
         "indexing": "INDEXING_STATE_UNSPECIFIED",
@@ -1676,9 +1662,69 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-11-26T17:16:43Z",
+        "lastCrawl": "2026-12-09T14:09:23Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
+        "canonical": null
+      },
+      {
+        "url": "https://jothiswaroop.com/creative-lab/india/",
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-12-09T14:30:24Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
+        "canonical": null
+      },
+      {
+        "url": "https://jothiswaroop.com/chennai/",
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-12-09T22:39:40Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
+        "canonical": null
+      },
+      {
+        "url": "https://jothiswaroop.com/chennai/digital-marketing/",
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-12-09T14:28:19Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
+        "canonical": null
+      },
+      {
+        "url": "https://jothiswaroop.com/chennai/lead-generation/",
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-12-09T14:30:00Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
+        "canonical": null
+      },
+      {
+        "url": "https://jothiswaroop.com/chennai/ai-automation/",
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-12-09T14:30:25Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
+        "canonical": null
+      },
+      {
+        "url": "https://jothiswaroop.com/chennai/ai-video-ads/",
+        "verdict": "NEUTRAL",
+        "coverage": "Discovered - currently not indexed",
+        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+        "lastCrawl": null,
+        "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexing": "INDEXING_STATE_UNSPECIFIED",
         "canonical": null
       },
       {
@@ -1686,7 +1732,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-11-15T20:51:23Z",
+        "lastCrawl": "2026-12-09T18:56:12Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
@@ -1716,7 +1762,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-11-15T17:28:12Z",
+        "lastCrawl": "2026-12-09T19:13:04Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
@@ -1746,7 +1792,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-12-09T03:54:58Z",
+        "lastCrawl": "2026-12-09T22:23:19Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
