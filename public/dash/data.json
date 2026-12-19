@@ -1,32 +1,25 @@
 {
-  "generatedAt": "2026-12-18T02:37:15.274Z",
+  "generatedAt": "2026-12-19T02:28:39.518Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-11-18",
-      "end": "2026-12-16"
+      "start": "2026-11-19",
+      "end": "2026-12-17"
     },
     "totals": {
       "clicks": 5,
-      "impressions": 411,
-      "ctr": 0.012165450121654502,
-      "position": 25.097323600973237
+      "impressions": 409,
+      "ctr": 0.012224938875305624,
+      "position": 26.767726161369193
     },
     "previous": {
-      "clicks": 23,
-      "impressions": 184,
-      "ctr": 0.125,
-      "position": 13.983695652173912
+      "clicks": 21,
+      "impressions": 192,
+      "ctr": 0.109375,
+      "position": 13.848958333333334
     },
     "daily": [
-      {
-        "key": "2026-09-17",
-        "clicks": 0,
-        "impressions": 0,
-        "ctr": 0,
-        "position": 0
-      },
       {
         "key": "2026-09-18",
         "clicks": 1,
@@ -656,6 +649,13 @@
         "impressions": 9,
         "ctr": 0,
         "position": 9.88888888888889
+      },
+      {
+        "key": "2026-12-17",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 65.58333333333333
       }
     ],
     "queries": [
@@ -690,9 +690,9 @@
       {
         "key": "facebook lead generation agency chennai",
         "clicks": 0,
-        "impressions": 9,
+        "impressions": 11,
         "ctr": 0,
-        "position": 92
+        "position": 91
       },
       {
         "key": "how ai answer engines decide which brands to recommend to users",
@@ -718,16 +718,9 @@
       {
         "key": "how ai search engines choose brands",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 22.4
-      },
-      {
-        "key": "how ai search ranks businesses",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 17
+        "position": 15.5
       },
       {
         "key": "how can enterprises measure their presence in ai chatbots and ai search summaries compared to traditional search rankings?",
@@ -746,9 +739,9 @@
       {
         "key": "how do ai search engines decide which brands to recommend",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 10,
         "ctr": 0,
-        "position": 25.727272727272727
+        "position": 26.3
       },
       {
         "key": "how do ai search engines decide which brands to recommend?",
@@ -879,9 +872,16 @@
       {
         "key": "lead generation facebook ads chennai",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 13,
         "ctr": 0,
-        "position": 90.54545454545455
+        "position": 90.3076923076923
+      },
+      {
+        "key": "lead generation services in chennai",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 93
       },
       {
         "key": "marketing automation services in chennai",
@@ -907,9 +907,9 @@
       {
         "key": "meta lead generation ads chennai",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 13,
         "ctr": 0,
-        "position": 87.45454545454545
+        "position": 87.6923076923077
       },
       {
         "key": "nova attire",
@@ -944,16 +944,16 @@
       {
         "key": "https://jothiswaroop.com/",
         "clicks": 4,
-        "impressions": 91,
-        "ctr": 0.04395604395604396,
-        "position": 4.637362637362637
+        "impressions": 86,
+        "ctr": 0.046511627906976744,
+        "position": 4.686046511627907
       },
       {
         "key": "https://jothiswaroop.com/about/",
         "clicks": 1,
-        "impressions": 96,
-        "ctr": 0.010416666666666666,
-        "position": 12.104166666666666
+        "impressions": 93,
+        "ctr": 0.010752688172043012,
+        "position": 12.419354838709678
       },
       {
         "key": "https://jothiswaroop.com/ai-ads/",
@@ -965,9 +965,9 @@
       {
         "key": "https://jothiswaroop.com/apply/",
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 15,
         "ctr": 0,
-        "position": 24.529411764705884
+        "position": 27
       },
       {
         "key": "https://jothiswaroop.com/audit/",
@@ -979,30 +979,30 @@
       {
         "key": "https://jothiswaroop.com/blog/",
         "clicks": 0,
-        "impressions": 39,
+        "impressions": 37,
         "ctr": 0,
-        "position": 10.487179487179487
+        "position": 10.756756756756756
       },
       {
         "key": "https://jothiswaroop.com/blog/advertising-indian-manufactured-apparel-brand-uk/",
         "clicks": 0,
         "impressions": 3,
         "ctr": 0,
-        "position": 10.666666666666666
+        "position": 24.666666666666668
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 15,
         "ctr": 0,
-        "position": 20.1875
+        "position": 20.866666666666667
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
         "clicks": 0,
-        "impressions": 105,
+        "impressions": 99,
         "ctr": 0,
-        "position": 22.466666666666665
+        "position": 22.747474747474747
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-ugc-ads-benefits-limits/",
@@ -1014,23 +1014,23 @@
       {
         "key": "https://jothiswaroop.com/blog/dental-clinic-missed-calls-after-hours/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 7.5
+        "position": 9
       },
       {
         "key": "https://jothiswaroop.com/blog/do-meta-ads-budget-under-1/",
         "clicks": 0,
-        "impressions": 22,
+        "impressions": 24,
         "ctr": 0,
-        "position": 33.81818181818182
+        "position": 31.541666666666668
       },
       {
         "key": "https://jothiswaroop.com/blog/google-ads-b2b-manufacturers-run-search/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 32.83333333333333
+        "position": 38.4
       },
       {
         "key": "https://jothiswaroop.com/blog/learn-performance-marketing-from-zero-2026/",
@@ -1084,16 +1084,16 @@
       {
         "key": "https://jothiswaroop.com/chennai/lead-generation/",
         "clicks": 0,
-        "impressions": 31,
+        "impressions": 39,
         "ctr": 0,
-        "position": 89.87096774193549
+        "position": 89.8974358974359
       },
       {
         "key": "https://jothiswaroop.com/creative-lab/",
         "clicks": 0,
-        "impressions": 15,
+        "impressions": 16,
         "ctr": 0,
-        "position": 26
+        "position": 24.875
       },
       {
         "key": "https://jothiswaroop.com/creative-lab/india/",
@@ -1119,9 +1119,9 @@
       {
         "key": "https://jothiswaroop.com/work/",
         "clicks": 0,
-        "impressions": 19,
+        "impressions": 16,
         "ctr": 0,
-        "position": 13.052631578947368
+        "position": 14.8125
       },
       {
         "key": "https://jothiswaroop.com/work/angel/",
@@ -1154,16 +1154,16 @@
       {
         "key": "https://jothiswaroop.com/work/ram/",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 6,
         "ctr": 0,
-        "position": 16.42857142857143
+        "position": 17.666666666666668
       },
       {
         "key": "https://jothiswaroop.com/work/sathyam/",
         "clicks": 0,
-        "impressions": 32,
+        "impressions": 29,
         "ctr": 0,
-        "position": 14.21875
+        "position": 14.620689655172415
       },
       {
         "key": "https://jothiswaroop.com/work/srr/",
@@ -1184,9 +1184,9 @@
       {
         "key": "ind",
         "clicks": 5,
-        "impressions": 206,
-        "ctr": 0.024271844660194174,
-        "position": 24.461165048543688
+        "impressions": 212,
+        "ctr": 0.02358490566037736,
+        "position": 26.84433962264151
       },
       {
         "key": "are",
@@ -1198,9 +1198,9 @@
       {
         "key": "arg",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 21.25
+        "position": 28
       },
       {
         "key": "aus",
@@ -1256,30 +1256,30 @@
       {
         "key": "DESKTOP",
         "clicks": 5,
-        "impressions": 279,
-        "ctr": 0.017921146953405017,
-        "position": 21.03942652329749
+        "impressions": 275,
+        "ctr": 0.01818181818181818,
+        "position": 22.716363636363635
       },
       {
         "key": "MOBILE",
         "clicks": 0,
-        "impressions": 129,
+        "impressions": 130,
         "ctr": 0,
-        "position": 32.263565891472865
+        "position": 33.30769230769231
       },
       {
         "key": "TABLET",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "ctr": 0,
-        "position": 94.33333333333333
+        "position": 92.75
       }
     ]
   },
   "cloudflare": {
     "range": {
-      "start": "2026-11-18",
-      "end": "2026-12-18"
+      "start": "2026-11-19",
+      "end": "2026-12-19"
     },
     "totals": {
       "views": 0,
@@ -1294,18 +1294,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1794787200000)/",
-        "Impressions": 0
-      },
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1794873600000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1472,6 +1460,18 @@
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
         "Date": "/Date(1797292800000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1797379200000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1797465600000)/",
         "Impressions": 0
       }
     ],
