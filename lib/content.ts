@@ -517,6 +517,10 @@ export const logos: { primary: ClientLogo[]; more: ClientLogo[] } = {
     // Added 27 Nov at Jothi's instruction. Logo supplied as a transparent orange wordmark; pale for the grey rest state,
     // wide because it is a 4:1 wordmark. No case page yet, so no link.
     { name: "Mangifera", file: "mangifera", pale: true, wide: true },
+    // Added 20 Dec at Jothi's instruction. Supplied as a transparent PNG (dark red wordmark, orange cup), so it is
+    // pre-keyed in scripts/logos.mjs. Not pale: the dark red holds up in the grey rest state. Wide: a 3.4:1 wordmark.
+    // No case page yet, so no link.
+    { name: "Doveton Cafe", file: "doveton-cafe", wide: true },
     { name: "Ram Textiles", file: "ram", caseSlug: "ram" },
     { name: "Sri Raja Rajeswari Traders", file: "srr", caseSlug: "srr" },
     { name: "Tharunis Jewellery", file: "tharunis", caseSlug: "tharunis" },
