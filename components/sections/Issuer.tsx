@@ -41,6 +41,16 @@ export default function Issuer() {
               <Link href="/systems/" className="font-semibold underline">the nine automations</Link>.
             </p>
 
+            {/* 20 Dec 2026: the homepage is the strongest page on the site, so it links the Chennai service pages
+                directly. Server-rendered on purpose (not IndiaOnly), so search engines see the links. */}
+            <p className="mt-4 max-w-[40rem] text-[0.9375rem]">
+              In Chennai, for West Mambalam, T. Nagar and the rest of the city:{" "}
+              <Link href="/chennai/digital-marketing/" className="font-semibold underline">digital marketing</Link>,{" "}
+              <Link href="/chennai/lead-generation/" className="font-semibold underline">lead generation</Link>,{" "}
+              <Link href="/chennai/ai-automation/" className="font-semibold underline">AI automation</Link> and{" "}
+              <Link href="/chennai/ai-video-ads/" className="font-semibold underline">AI video ads</Link>.
+            </p>
+
             <div className="mt-8"><Button href="/about/" variant="quiet">The full story, the referral chain and the recognition</Button></div>
           </div>
         </div>

@@ -29,7 +29,7 @@ export type LocalPage = {
 };
 
 /** When these pages last changed in substance. Shown on the page and used as dateModified. */
-export const localUpdated = "2026-12-09";
+export const localUpdated = "2026-12-20";
 
 /** Who wrote the pages and why they're worth trusting: facts already published in llms.txt. */
 export const localAuthor = {
@@ -70,6 +70,13 @@ export const localPages: LocalPage[] = [
         ],
       },
       {
+        h: "For showrooms and shops in T. Nagar",
+        p: [
+          "T. Nagar runs on walk-in retail: jewellery, silk and textile showrooms around Ranganathan Street and Pondy Bazaar. For a showroom the ad's job is usually a WhatsApp conversation or a visit, not a form, so the campaign is a click-to-WhatsApp ad shown to people within a few kilometres of the store, with the collection on video.",
+          "Every message can get an instant WhatsApp reply with the catalogue and the store timings, so a buyer who writes at night is still answered before the shop opens. The closest result on record is a Chennai jewellery brand with four showrooms: 321 WhatsApp and Instagram conversations from five messaging campaigns.",
+        ],
+      },
+      {
         h: "How it starts",
         p: [
           "With the free 10-minute audit: it shows where the ad spend is leaking, and whether the ads, the follow-up or the website is the bottleneck. If ads are the answer, the first month runs as a test with one weekly number you can check in Ads Manager yourself.",
@@ -81,6 +88,7 @@ export const localPages: LocalPage[] = [
       { q: "Can a small Chennai business start with a small budget?", a: "Yes. Angel Homemade Cakes, a home bakery in Chennai, got 84 order leads from three campaigns running at ₹200 a day, ₹5,508 in total." },
       { q: "Which areas of Chennai do you serve?", a: "West Mambalam, T. Nagar, Ashok Nagar, Kodambakkam, K. K. Nagar, Vadapalani, Saidapet, Nungambakkam, Guindy, Mylapore, Virugambakkam, Valasaravakkam and the rest of Chennai, as well as clients across Tamil Nadu, the UK and the US." },
       { q: "How do I know the results are real?", a: "Every figure on this site links to the Meta Ads Manager screenshot it was counted from. Leads are counted as Meta lead-form submissions, and each one is recorded in Meta's own lead centre against the ad and form that produced it." },
+      { q: "Do you work with shops and showrooms in T. Nagar?", a: "Yes. T. Nagar is one of the areas served, along with West Mambalam, Ashok Nagar and Kodambakkam. For a showroom the usual setup is a click-to-WhatsApp ad shown near the store, an instant reply with the catalogue, and one weekly number you can check in Ads Manager." },
       { q: "Is this an agency or one person?", a: "One person. Be The Brand is the studio name I worked under for the Chennai projects, the name you'll hear in the client videos. Same person, same receipts." },
     ],
     links: [
