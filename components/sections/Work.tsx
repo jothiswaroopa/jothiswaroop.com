@@ -4,7 +4,6 @@ import Result from "@/components/Result";
 import { CroreFigure, CroreNote } from "@/components/Crore";
 import Reveal from "@/components/motion/Reveal";
 import Button from "@/components/Button";
-import Showreel from "@/components/Showreel";
 import FeaturedGrid from "@/components/FeaturedGrid";
 import HScroller from "@/components/HScroller";
 import CreativeGallery from "@/components/CreativeGallery";
@@ -48,7 +47,6 @@ export default function Work() {
           </HScroller>
         </Reveal>
 
-        <Showreel />
         <CreativeGallery />
 
         {/* External proof */}

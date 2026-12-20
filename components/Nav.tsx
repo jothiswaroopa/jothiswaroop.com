@@ -72,7 +72,7 @@ export default function Nav() {
   const credential = story.titles.split(" · ")[0]; // "Certified Performance Marketer": on every screen size, always
   const primary = india
     ? <a href={wa} target="_blank" rel="noreferrer" className={`${small} bg-signal text-stock hover:bg-ink`}>WhatsApp</a>
-    : <Link href="/#reply" className={`${small} bg-signal text-stock hover:bg-ink`}>Free AI ad</Link>;
+    : <a href={calHref(site.calendar, { notes: "From the menu" })} target="_blank" rel="noreferrer" className={`${small} bg-signal text-stock hover:bg-ink`}>Book a call</a>;
 
   return (
     <>
@@ -154,7 +154,7 @@ export default function Nav() {
               <Link href="/audit/" onClick={() => setOpen(false)} className={`${bar} border border-ink text-ink`}>Free audit</Link>
               {india
                 ? <a href={wa} target="_blank" rel="noreferrer" className={`${bar} bg-signal text-stock`}>WhatsApp</a>
-                : <Link href="/#reply" onClick={() => setOpen(false)} className={`${bar} bg-signal text-stock`}>Free AI ad</Link>}
+                : <a href={calHref(site.calendar, { notes: "From the menu" })} target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className={`${bar} bg-signal text-stock`}>Book a call</a>}
             </div>
             <p className="mt-6 text-sm text-ink">{site.base} <span aria-hidden>·</span> {site.whatsappDisplay}</p>
           </m.div>
@@ -176,8 +176,8 @@ export default function Nav() {
           </>
         ) : onPricing ? (
           <>
-            {/* The price list's exits are its two offers: the free ad, and a call about lead generation. */}
-            <a href="#reply" className={`${bar} border border-ink text-ink`}>Free AI ad</a>
+            {/* The price list's exits: the free audit, and a call. (20 Dec 2026: the free AI ad moved to Creative Lab.) */}
+            <Link href="/audit/" className={`${bar} border border-ink text-ink`}>Free audit</Link>
             <a href={calHref(site.calendar, { notes: "From the pricing page" })} target="_blank" rel="noreferrer" className={`${bar} bg-signal text-stock`}>Book a call</a>
           </>
         ) : (
@@ -185,7 +185,7 @@ export default function Nav() {
             <Link href="/audit/" className={`${bar} border border-ink text-ink`}>Free audit</Link>
             {india
               ? <a href={wa} target="_blank" rel="noreferrer" className={`${bar} bg-signal text-stock`}>WhatsApp</a>
-              : <Link href="/#reply" className={`${bar} bg-signal text-stock`}>Free AI ad</Link>}
+              : <a href={calHref(site.calendar, { notes: "From the bottom bar" })} target="_blank" rel="noreferrer" className={`${bar} bg-signal text-stock`}>Book a call</a>}
           </>
         )}
       </div>

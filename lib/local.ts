@@ -43,10 +43,10 @@ export const localPages: LocalPage[] = [
     name: "Digital marketing",
     serviceType: "Digital marketing",
     title: "Digital Marketing Agency in Chennai: T. Nagar & West Mambalam | Jothi Swaroop",
-    description: "Digital marketing in Chennai for West Mambalam, T. Nagar and the city: Meta ads for enquiries, AI video ads and WhatsApp follow-up, every result on record.",
+    description: "Digital marketing in Chennai for West Mambalam, T. Nagar and the city: Meta ads for enquiries and sales, and the WhatsApp follow-up behind them, every result on record.",
     h1: "Digital marketing in Chennai, from West Mambalam to T. Nagar",
     answer:
-      "Jothi Swaroop is a performance marketer in Chennai. He runs Meta ads on Facebook and Instagram for enquiries and sales, makes AI video ads, and builds the WhatsApp follow-up behind them, for businesses in West Mambalam, T. Nagar, Ashok Nagar, Kodambakkam and across Chennai. Across nine ad accounts the work has produced 7,341 lead-form submissions, and every figure on this site links to the Ads Manager screenshot it was counted from.",
+      "Jothi Swaroop is a performance marketer in Chennai. He runs Meta ads on Facebook and Instagram for enquiries and sales, and builds the WhatsApp follow-up behind them, for businesses in West Mambalam, T. Nagar, Ashok Nagar, Kodambakkam and across Chennai. Across nine ad accounts the work has produced 7,341 lead-form submissions, and every figure on this site links to the Ads Manager screenshot it was counted from.",
     proof: [
       { value: "7,341", label: "lead-form submissions across 9 ad accounts", href: "/work/" },
       { value: "321", label: "WhatsApp and Instagram conversations for Tharunis Jewellery, Chennai", href: "/work/tharunis/" },
@@ -57,7 +57,7 @@ export const localPages: LocalPage[] = [
       {
         h: "What the work is",
         p: [
-          "Three things, run together. Meta ads that bring enquiries, through lead forms or WhatsApp click-to-message. AI video ads, so there is always new creative to test. And the follow-up that answers every enquiry within seconds, so the money spent on the ad isn't lost at the reply.",
+          "Two things, run together. Meta ads that bring enquiries, through lead forms or WhatsApp click-to-message, with fresh creative to test. And the follow-up that answers every enquiry within seconds, so the money spent on the ad isn't lost at the reply.",
           "Around those: landing pages built for one offer, and search work so the business is found on Google and named by AI assistants. One person runs all of it, so nothing is lost between an ads team, a design team and a developer.",
         ],
       },
@@ -66,7 +66,7 @@ export const localPages: LocalPage[] = [
         p: [
           "Tharunis Jewellery has four showrooms in Chennai. Five messaging campaigns started 321 WhatsApp and Instagram conversations, and a jhumka video drove 5,687 link clicks at ₹0.39 each, reaching 156K people on ₹2,214.",
           "Sri Raja Rajeswari Traders, a pooja-products manufacturer and distributor, had never had a trackable enquiry from ads. The first campaigns brought 323 retailer and distributor leads at ₹37.15 on ₹12,000, plus a WhatsApp campaign at ₹13.71 per conversation.",
-          "Angel Homemade Cakes, a home bakery, got 84 order leads from three small campaigns at ₹200 a day, ₹5,508 in all. For VROOM 2026, the Vysya Rally of Our Madras, Be The Brand was Official Digital Partner: posters, email automation and AI videos. The organising committee said on camera that all their sponsors enjoyed the AI videos.",
+          "Angel Homemade Cakes, a home bakery, got 84 order leads from three small campaigns at ₹200 a day, ₹5,508 in all. For VROOM 2026, the Vysya Rally of Our Madras, Be The Brand was Official Digital Partner.",
         ],
       },
       {
@@ -94,7 +94,6 @@ export const localPages: LocalPage[] = [
     links: [
       { t: "Lead generation in Chennai", h: "/chennai/lead-generation/" },
       { t: "AI automation in Chennai", h: "/chennai/ai-automation/" },
-      { t: "AI video ads in Chennai", h: "/chennai/ai-video-ads/" },
       { t: "All case studies", h: "/work/" },
     ],
     quote: { text: "Amazing, holistic deliverables — right from the registration to the promo videos to the social media throughout the entire programme.", name: "Kala Praveen", role: "Architect, Cynosure Architects, Chennai" },
@@ -202,54 +201,5 @@ export const localPages: LocalPage[] = [
       { t: "The AI Accelerator", h: "/pricing/#accelerator" },
     ],
     quote: { text: "Frankly speaking, I am not that tech savvy. I was not sure where to start. Jothi Swaroop designed a course content specifically for me — now I am very confident of using AI tools.", name: "D Balaji", role: "Centralised AC design, BSHIP Chennai Tycoons" },
-  },
-  {
-    slug: "ai-video-ads",
-    name: "AI video ads",
-    serviceType: "AI video ad production",
-    title: "AI Video Ads & AI UGC in Chennai, Made From Product Photos | Jothi Swaroop",
-    description: "AI video ads in Chennai: creator-style AI UGC and studio-look commercials made from your product photos, in Tamil, English and more. A free sample ad first.",
-    h1: "AI video ads in Chennai, made from the product photos you already have",
-    answer:
-      "Jothi Swaroop makes AI video ads in Chennai: creator-style AI UGC videos and studio-look product commercials, generated from a brand's product photos and written to be tested on Meta. Films have been made for Top-5 El Alimentos, House of Vummudi and the VROOM 2026 sponsors, with voiceovers in Tamil, Hindi, Telugu, Malayalam, Kannada, English and more.",
-    proof: [
-      { value: "2", label: "AI commercials for Top-5 El Alimentos, an FMCG food brand", href: "/creative-lab/" },
-      { value: "6+", label: "languages for voiceovers, Tamil included", href: "/creative-lab/" },
-      { value: "48 h", label: "for a free sample ad of your product, no call needed", href: "/creative-lab/#free" },
-    ],
-    sections: [
-      {
-        h: "Two kinds of ad",
-        p: [
-          "AI UGC: a creator-style video where a person on camera holds the product and talks about it, the format brands buy most for Instagram and Facebook because it reads like a recommendation. And the AI commercial: a finished short film with product shots, sound design and a cut for Reels and Shorts.",
-          "Both start from the photos you already have. No creator to brief, no samples to ship, and a new face and script for every test, so a brand can run five UGC angles for the cost of one creator video.",
-          "Why volume matters: Meta now says creative diversification, not niche targeting, is the best lever to find the most relevant audiences. In Meta's words the creative now does much of the targeting: different hooks, messages and visuals find different buyers.",
-        ],
-      },
-      {
-        h: "Made for real brands",
-        p: [
-          "Two commercials are live for Top-5 El Alimentos, and the House of Vummudi jewellery commercial and the VROOM 2026 sponsor film are in the same showreel. The VROOM organising committee said on camera that all their sponsors enjoyed the AI videos, and that the big brands were very appreciative.",
-        ],
-      },
-    ],
-    faqs: [
-      { q: "Are AI video ads good enough to run as real ads?", a: "The two Top-5 El Alimentos films and the House of Vummudi commercial were made for real brands. The honest test is the same as for any creative: run it next to what you have and let the ad account show which one buyers respond to." },
-      { q: "Can the ads be in Tamil?", a: "Yes. Voiceovers are made in Tamil, Hindi, Telugu, Malayalam, Kannada, English and more, including American, British and Australian accents for ads abroad." },
-      { q: "Do I need a photo shoot?", a: "No. The ads are made from the product photos you already have." },
-      { q: "Are AI UGC ads allowed in India?", a: "Yes, with two conditions from ASCI's 2026 guidelines: label any synthetic influencer or ambassador, and never use an AI presenter to fake a customer testimonial, label or no label." },
-      { q: "How do I see what it would look like for my product?", a: "Ask for a free sample ad on Creative Lab: send your product link or a photo, and a 15-second sample comes back within 48 hours. No call, no charge." },
-    ],
-    links: [
-      { t: "See the films on Creative Lab", h: "/creative-lab/" },
-      { t: "AI UGC ads: the benefits and the line", h: "/blog/ai-ugc-ads-benefits-limits/" },
-      { t: "Digital marketing in Chennai", h: "/chennai/digital-marketing/" },
-      { t: "Lead generation in Chennai", h: "/chennai/lead-generation/" },
-    ],
-    quote: { text: "They did posters, email automation, AI videos — all our sponsors enjoyed the AI videos. All the big brands were very appreciative.", name: "VROOM 2026 organising committee", role: "B-SHIP Chennai Tycoons · Vysya Rally of Our Madras" },
-    sources: [
-      { t: "The Creative Advantage: Diversification with Meta Andromeda", h: "https://business.meta.com/news/the-creative-advantage-unlocking-the-power-of-diversification-with-meta-andromeda/", publisher: "Meta for Business" },
-      { t: "Guidelines for Responsible Labelling of Synthetically Generated Content in Advertising (press release)", h: "https://www.ascionline.in/wp-content/uploads/2026/09/Press-Release_Guidelines-for-Responsible-Labelling-of-Synthetically-Generated-Content-in-Advertising.pdf", publisher: "Advertising Standards Council of India" },
-    ],
   },
 ];

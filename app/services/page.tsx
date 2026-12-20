@@ -8,15 +8,15 @@ import { site, schemaAreas } from "@/lib/content";
 import Icon from "@/components/Icon";
 
 export const metadata = {
-  title: "Digital Marketing Services in Chennai — Meta Ads, AI Ads & Automation | Jothi Swaroop",
-  description: "Digital marketing from Chennai: Meta ads on Facebook and Instagram, AI commercials and UGC-style ads, WhatsApp automation and AI receptionists, websites and landing pages, SEO and GEO. For India, the UK, US, Canada and Australia.",
+  title: "Digital Marketing Services in Chennai — Meta Ads, Lead Generation & AI Automation | Jothi Swaroop",
+  description: "Digital marketing from Chennai: Meta ads on Facebook and Instagram, WhatsApp automation and AI receptionists, websites and landing pages, SEO and GEO. For India, the UK, US, Canada and Australia.",
   alternates: { canonical: "/services/" },
   openGraph: { title: "Services — Jothi Swaroop", url: "/services/", images: ["/og.png"] },
 };
 
 /**
  * One URL per thing people actually search for. The homepage Services section stays short; this page carries the
- * searchable names (Facebook ads, AI ads, WhatsApp automation, landing pages…) and links each service to its receipts.
+ * searchable names (Facebook ads, WhatsApp automation, landing pages…) and links each service to its receipts.
  */
 const SERVICES = [
   {
@@ -55,19 +55,6 @@ const SERVICES = [
     proof: "GVP Enterprises LLP · Vaasavi IVF Micro Finance · jothiswaroop.com (the case study you're reading)",
     links: [{ t: "About this site's build", h: "/blog/" }],
     faq: { q: "How long does a website take?", a: "A landing page for an ad campaign: about a week. A full site like this one with case studies, forms, blog and analytics: six to ten weeks, most of it spent on the words and the proof rather than the code." },
-  },
-  {
-    id: "video-content-production",
-    name: "AI commercials, AI UGC videos & content production",
-    lead: "Two kinds of finished ad film, generated end to end: cinematic product commercials and UGC-style creator videos — sold by the film or as a monthly set. Plus ad scripts, reels, brand films and shoots.",
-    body: [
-      "An AI commercial here is a finished short film, under a minute: a written concept, generated footage and product shots, sound design and a cut for Reels, Shorts and TikTok, with a 16:9 master when you need one. Two are live for Top-5 El Alimentos, an FMCG food brand; the House of Vummudi jewellery commercial and the VROOM 2026 sponsor film are in the same showreel, alongside twelve concept pieces made to show the range: five films across skincare, fragrance, haircare, organic beauty and Gen Z beauty, and seven AI UGC ads — saree, two for jewellery, serum, sunscreen, coffee and ecommerce.",
-      "AI UGC is the other format: a creator-style video where a person on camera holds the product and talks about it, the way a customer would. It is the format brands are buying most for Meta and TikTok right now, because it reads as a recommendation rather than an ad — and the honest test is the same: run it beside your current creative and let the account decide. Generated the same way — no creator to brief, no shipping samples, a new face and script for every test — so a brand can run five UGC angles for the cost of one creator video.",
-      "Brands buy this one of two ways: a single film for a launch, or a monthly set so there is always something new to test in the ad account. Creative is the biggest lever in a Meta account and the most under-invested; a set of ten fresh commercials a month is how you keep finding the winner. Scripts, shoots and social media management run alongside to the same monthly plan.",
-    ],
-    proof: "Top-5 El Alimentos · House of Vummudi · VROOM 2026 sponsor film · Arkstorie · Tharunis Jewellery",
-    links: [{ t: "See the films on Creative Lab", h: "/creative-lab/" }],
-    faq: { q: "Are AI commercials and AI UGC videos good enough to run as real ads?", a: "The two Top-5 El Alimentos films and the House of Vummudi commercial were made for real brands, and the VROOM 2026 committee said on camera that all their sponsors enjoyed the AI videos. The honest test is the same as any creative: run it in the account next to what you have and see which one buyers respond to. Watch the showreel first and judge the craft yourself." },
   },
   {
     id: "seo-geo-linkedin",
@@ -124,11 +111,14 @@ export default function ServicesPage() {
         <BackLink className="mb-8" />
         <h1 className="mt-6 max-w-4xl text-[clamp(2.5rem,6vw,5.5rem)] leading-[1.02]">Ads that bring customers. Systems that keep them.</h1>
         <p className="mt-6 max-w-2xl text-xl leading-relaxed text-ink">
-          Digital marketing from Chennai: Meta ads, AI ad films, WhatsApp automation and AI receptionists, websites and search — for founder-led businesses in the United Kingdom, the United States, Canada, Australia and India. Every service below links to the work it produced, and <Link href="/pricing/" className="underline-slide text-ink">the prices are public</Link>.
+          Digital marketing from Chennai: Meta ads, WhatsApp automation and AI receptionists, websites and search — for founder-led businesses in the United Kingdom, the United States, Canada, Australia and India. Every service below links to the work it produced, and <Link href="/pricing/" className="underline-slide text-ink">the prices are public</Link>.
         </p>
 
         <p className="mt-4 max-w-2xl text-[0.9375rem] text-ink">
-          In Chennai? <Link href="/chennai/digital-marketing/" className="font-semibold underline">Digital marketing</Link>, <Link href="/chennai/lead-generation/" className="font-semibold underline">lead generation</Link>, <Link href="/chennai/ai-automation/" className="font-semibold underline">AI automation</Link> and <Link href="/chennai/ai-video-ads/" className="font-semibold underline">AI video ads</Link> in Chennai.
+          In Chennai? <Link href="/chennai/digital-marketing/" className="font-semibold underline">Digital marketing</Link>, <Link href="/chennai/lead-generation/" className="font-semibold underline">lead generation</Link> and <Link href="/chennai/ai-automation/" className="font-semibold underline">AI automation</Link> in Chennai.
+        </p>
+        <p className="mt-2 max-w-2xl text-[0.9375rem] text-ink">
+          AI video ads and commercials are made at <a href="/creative-lab/" className="font-semibold underline">Creative Lab</a>, with their own work and prices.
         </p>
 
         <nav aria-label="Services" className="mt-10 flex flex-wrap gap-2">

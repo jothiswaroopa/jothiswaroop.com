@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   // Search title (26 Nov 2026): name first for name searches, then the words buyers type — "digital marketing" appeared
   // nowhere on the homepage, and Maps/Search match on it ("digital marketing near me", "… in Chennai").
   title: "Jothi Swaroop — Digital & Performance Marketing, AI Automation | Chennai",
-  description: "Digital and performance marketer and AI automation engineer in Chennai. Meta and Google ads that bring leads and sales, AI video ads, and WhatsApp AI receptionists for founder-led businesses in India, the UK, the US, Canada and Australia.",
+  description: "Digital and performance marketer and AI automation engineer in Chennai. Meta and Google ads that bring leads and sales, and WhatsApp AI receptionists for founder-led businesses in India, the UK, the US, Canada and Australia.",
   keywords: ["Jothi Swaroop", "Jothi Swaroopa", "performance marketer Chennai", "Meta ads Tirupur manufacturers", "AI automation engineer India", "n8n automation", "Gen AI architect", "lead generation for manufacturers UK", "digital marketing consultant Chennai"],
   authors: [{ name: "Jothi Swaroop", url: "https://jothiswaroop.com" }],
   creator: "Jothi Swaroop",
@@ -112,7 +112,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             description: "Performance marketer and AI-systems builder in Chennai, working with founder-led businesses in the UK, US and India.",
             address: { "@type": "PostalAddress", addressLocality: "Chennai", addressRegion: "Tamil Nadu", addressCountry: "IN" },
             sameAs: [site.socials.linkedin, site.socials.instagram, "https://instagram.com/jothiswaroop.ai", site.google.profile].filter(Boolean),
-            knowsAbout: ["Meta Ads", "AI video ads", "Lead generation", "WhatsApp automation", "AI agents", "n8n", "Generative engine optimisation", "Performance marketing"],
+            knowsAbout: ["Meta Ads", "Lead generation", "WhatsApp automation", "AI agents", "n8n", "Generative engine optimisation", "Performance marketing"],
             award: ["Prompt Engineering Champion 2025", "Tamil Nadu Digital Summit award 2026", "Official Digital Partner, VROOM 2026"],
             performerIn: { "@type": "EducationEvent", name: "The Importance of Digital Marketing & AI Automation", description: "Seminar for 60+ entrepreneurs at a business networking meeting", location: { "@type": "Place", name: "Salem, Tamil Nadu, India" }, startDate: "2025-07" },
             areaServed: schemaAreas,

@@ -7,7 +7,7 @@ import { localPages } from "@/lib/local";
 
 export const metadata = {
   title: { absolute: "Digital Marketing, Lead Generation & AI Automation in Chennai | Jothi Swaroop" },
-  description: "Marketing and AI services in Chennai for West Mambalam, T. Nagar and the rest of the city: Meta ads for enquiries, AI video ads and AI automation, every result on record.",
+  description: "Marketing and AI services in Chennai for West Mambalam, T. Nagar and the rest of the city: Meta ads for enquiries and AI automation, every result on record.",
   alternates: { canonical: "/chennai/" },
   openGraph: { title: "Digital marketing & AI automation in Chennai — Jothi Swaroop", url: "/chennai/", images: ["/og.png"] },
 };
@@ -40,7 +40,7 @@ export default function ChennaiPage() {
         <BackLink className="mb-8" />
         <h1 className="mt-6 max-w-4xl text-[clamp(2.25rem,5.5vw,5rem)] leading-[1.03]">Digital marketing and AI automation in Chennai</h1>
         <p className="mt-6 max-w-3xl text-xl leading-relaxed text-ink">
-          Jothi Swaroop is a performance marketer based in Chennai, serving West Mambalam, T. Nagar, Ashok Nagar, Kodambakkam and the rest of the city. The work is Meta ads that bring enquiries, AI video ads, and the AI automation that answers every enquiry. Across nine ad accounts it has produced 7,341 lead-form submissions, for clients that include Tharunis Jewellery, Sri Raja Rajeswari Traders and Angel Homemade Cakes in Chennai.
+          Jothi Swaroop is a performance marketer based in Chennai, serving West Mambalam, T. Nagar, Ashok Nagar, Kodambakkam and the rest of the city. The work is Meta ads that bring enquiries, and the AI automation that answers every one of them. Across nine ad accounts it has produced 7,341 lead-form submissions, for clients that include Tharunis Jewellery, Sri Raja Rajeswari Traders and Angel Homemade Cakes in Chennai.
         </p>
 
         <div className="mt-14 divide-y hairline border-y hairline">

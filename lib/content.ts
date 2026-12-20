@@ -36,12 +36,12 @@ export const hero = {
   // alt A: "Every client since was introduced by the one before." · alt C: "Zero cold pitches, ever."
   // *…* = amber (the proof number) · _…_ = italic (the payoff) · NBSPs keep each marked phrase on one line
   // A/B alt (kept for testing): "Zero cold pitches for me."
-  sub: "I watched agencies sell reports. I decided to sell customers. Meta ads, AI ad films and follow-up automation — every discipline under one roof, for founders in India, the\u00a0UK, the\u00a0US, Canada and Australia.",
+  sub: "I watched agencies sell reports. I decided to sell customers. Meta ads, follow-up automation and the websites they land on — every discipline under one roof, for founders in India, the\u00a0UK, the\u00a0US, Canada and Australia.",
   // The Rate Card opening (13 Nov 2026): the first two sentences of `sub` are the page's headline, and the
   // rest is the line under it. Same words as `sub`, split, so nothing here is new copy.
   // Each sentence is set on two fixed lines, so it breaks the same way on a phone as on a desk.
   thesis: [["I watched agencies", "sell reports."], ["I decided to", "sell customers."]],
-  lede: "Meta ads, AI ad films and follow-up automation — every discipline under one roof, for founders in India, the\u00a0UK, the\u00a0US, Canada and Australia.",
+  lede: "Meta ads, follow-up automation and the websites they land on — every discipline under one roof, for founders in India, the\u00a0UK, the\u00a0US, Canada and Australia.",
   ctaPrimary: { label: "See offers & prices", href: "/pricing/" },
   ctaSecondary: { label: "Run the free Bottleneck Audit", href: "/audit/" },
   videoSrc: "", // pending — 60–90s straight-to-lens
@@ -955,7 +955,7 @@ export const PLANS_HIGHEST_FIRST = true;
 
 export const plans: { headline: string; sub: string; usd: PlanList; inr: PlanList } = {
   headline: "What it costs, what you get, and what happens if it doesn't work.",
-  sub: "Two services, three plans each, for any business that sells something worth buying. Month to month, no lock-in, and every plan starts with something free, so you see the work before you pay for it.",
+  sub: "Three plans for any business that sells something worth buying. Month to month, no lock-in, and every plan starts with something free, so you see the work before you pay for it.",
   usd: {
     services: [
       {
@@ -1174,7 +1174,7 @@ export const aiAds = {
 export const faq = [
   {
     q: "What does it cost?",
-    a: "Two services — Meta ads and AI ads & commercials — with three plans each: Starter, Growth and Scale. Prices, what's inside and the free first step are in the rates above and on the pricing page. Month to month, no lock-in, and every Meta ads plan starts with a 30-day pilot at half price, credited in full.",
+    a: "Meta ads, run for you, in three plans: Starter, Growth and Scale. AI video ads and commercials are sold separately on Creative Lab. Prices, what's inside and the free first step are in the rates above and on the pricing page. Month to month, no lock-in, and every Meta ads plan starts with a 30-day pilot at half price, credited in full.",
   },
   {
     q: "What if it doesn't work?",
@@ -1183,11 +1183,11 @@ export const faq = [
   },
   {
     q: "Who owns the ad account and the ads?",
-    a: "You do. Campaigns run in your own Meta ad account, and every film, image and file is yours to keep. If we stop working together, nothing is held back.",
+    a: "You do. Campaigns run in your own Meta ad account, and every ad, image and file is yours to keep. If we stop working together, nothing is held back.",
   },
   {
     q: "Why you and not an agency?",
-    a: "An agency splits your growth across departments and a junior joins the dots. Here the strategy, the media buying, the creative, the film and the automation come from the same brain — the one that built every result on this page — plus the machines that keep following up when I'm asleep.",
+    a: "An agency splits your growth across departments and a junior joins the dots. Here the strategy, the media buying, the creative and the automation come from the same brain — the one that built every result on this page — plus the machines that keep following up when I'm asleep.",
   },
   {
     q: "Do you work with international clients?",

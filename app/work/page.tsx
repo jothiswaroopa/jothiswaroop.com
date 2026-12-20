@@ -5,7 +5,7 @@ import Close from "@/components/sections/Close";
 
 export const metadata = {
   title: "Work — Nine Ad Accounts, Every Ads Manager Screenshot | Jothi Swaroop",
-  description: "Every case with its Ads Manager screenshot and how the number was counted: 7,341 lead-form submissions, 876 conversations, 1.36M+ people reached across nine ad accounts. Films, client-reported results and video testimonials.",
+  description: "Every case with its Ads Manager screenshot and how the number was counted: 7,341 lead-form submissions, 876 conversations, 1.36M+ people reached across nine ad accounts. Client-reported results and video testimonials.",
   alternates: { canonical: "/work/" },
   openGraph: { title: "Work, with every screenshot — Jothi Swaroop", url: "/work/", images: ["/og.png"] },
 };

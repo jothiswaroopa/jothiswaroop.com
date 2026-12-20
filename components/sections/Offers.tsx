@@ -137,6 +137,10 @@ function SinglePieces({ s }: { s: PlanService }) {
  * below it. Each service with its three plans as single rates, its free first step and its one action; the plans in
  * full live on /pricing/ (or /india/).
  */
+/** 20 Dec 2026 (Jothi): AI video ads and commercials are sold on Creative Lab, not on the main site, so the main
+ *  site's rates show the Meta plans only. The AI plans stay in lib/content for the /ai-ads/ cold-email page (noindex). */
+const mainSite = (l: PlanList) => l.services.filter((s) => s.id !== "ai");
+
 export function RateCard({ market = "auto", replyHref = "#reply" }: { market?: Cur | "auto"; replyHref?: string }) {
   const cur = useCur(market);
   const list: PlanList = plans[cur];
@@ -150,7 +154,7 @@ export function RateCard({ market = "auto", replyHref = "#reply" }: { market?: C
           {cur === "usd" ? "US dollars" : "Indian rupees"}<span className="hidden md:inline"> · month to month</span>
         </p>
       </div>
-      {list.services.map((s) => (
+      {mainSite(list).map((s) => (
         <section key={s.id}>
           <div className="scotch mb-5 mt-6 md:mb-6 md:mt-8" aria-hidden />
           <h3 className="display text-[1.5rem] md:text-[2rem]">{s.name}</h3>
@@ -206,7 +210,7 @@ export default function Offers({ market = "auto", heading = "h2", replyHref = "#
       <div className="mx-auto max-w-[1440px] px-5 py-16 md:px-10 md:py-24">
         <H id="offers-heading" className="max-w-4xl text-[clamp(2.25rem,5vw,4.5rem)]">{plans.headline}</H>
         <p className="mt-6 max-w-2xl text-lg">{plans.sub}</p>
-        {list.services.map((s) => (
+        {mainSite(list).map((s) => (
           <section key={s.id} id={s.id === "meta" ? "meta-ads" : "ai-ads"} className="mt-16 scroll-mt-28 md:mt-24">
             <div className="scotch mb-6" aria-hidden />
             <S className="display text-[clamp(1.75rem,3vw,2.75rem)]">{s.name}</S>
@@ -226,7 +230,8 @@ export default function Offers({ market = "auto", heading = "h2", replyHref = "#
             </div>
           </section>
         ))}
-        <div className="mt-16 grid gap-3 border-t border-line pt-6 md:grid-cols-2 md:gap-16">
+        <p className="mt-16 max-w-2xl text-[0.9375rem]">AI video ads and commercials are made at <a href="/creative-lab/" className="font-semibold underline">Creative Lab</a>, with their own work and prices.</p>
+        <div className="mt-8 grid gap-3 border-t border-line pt-6 md:grid-cols-2 md:gap-16">
           <p className="font-semibold">{list.footnote ?? ""}</p>
           <p>{list.limit}</p>
         </div>
