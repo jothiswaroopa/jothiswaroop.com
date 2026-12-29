@@ -1,32 +1,25 @@
 {
-  "generatedAt": "2026-12-28T03:06:59.091Z",
+  "generatedAt": "2026-12-29T04:49:04.936Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-11-28",
-      "end": "2026-12-26"
+      "start": "2026-11-29",
+      "end": "2026-12-27"
     },
     "totals": {
-      "clicks": 4,
-      "impressions": 410,
-      "ctr": 0.00975609756097561,
-      "position": 33.702439024390245
+      "clicks": 3,
+      "impressions": 390,
+      "ctr": 0.007692307692307693,
+      "position": 32.853846153846156
     },
     "previous": {
-      "clicks": 17,
-      "impressions": 280,
-      "ctr": 0.060714285714285714,
-      "position": 14.253571428571428
+      "clicks": 18,
+      "impressions": 311,
+      "ctr": 0.05787781350482315,
+      "position": 16.385852090032156
     },
     "daily": [
-      {
-        "key": "2026-09-27",
-        "clicks": 1,
-        "impressions": 2,
-        "ctr": 0.5,
-        "position": 3
-      },
       {
         "key": "2026-09-28",
         "clicks": 0,
@@ -656,6 +649,13 @@
         "impressions": 3,
         "ctr": 0.3333333333333333,
         "position": 3.3333333333333335
+      },
+      {
+        "key": "2026-12-27",
+        "clicks": 0,
+        "impressions": 12,
+        "ctr": 0,
+        "position": 9.25
       }
     ],
     "queries": [
@@ -697,9 +697,9 @@
       {
         "key": "how ai search engines choose brands",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 3.3333333333333335
+        "position": 2.5
       },
       {
         "key": "how ai search ranks businesses",
@@ -739,7 +739,7 @@
       {
         "key": "how do ai search engines decide which saas tools to recommend",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
         "position": 54
       },
@@ -823,16 +823,16 @@
       {
         "key": "jothiswaroop.com",
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 2,
         "ctr": 0,
-        "position": 38.916666666666664
+        "position": 1
       },
       {
         "key": "jyothi swaroop",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 24
+        "position": 21
       },
       {
         "key": "jyothi swaroop bevara",
@@ -893,9 +893,9 @@
       {
         "key": "nova attire",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 5,
         "ctr": 0,
-        "position": 7.5
+        "position": 8.2
       },
       {
         "key": "product video ad ai",
@@ -921,9 +921,9 @@
       {
         "key": "sathyam labels",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 10.25
+        "position": 10.666666666666666
       },
       {
         "key": "sathyam textiles tirupur",
@@ -943,52 +943,52 @@
     "pages": [
       {
         "key": "https://jothiswaroop.com/",
-        "clicks": 2,
-        "impressions": 71,
-        "ctr": 0.028169014084507043,
-        "position": 5.28169014084507
+        "clicks": 1,
+        "impressions": 70,
+        "ctr": 0.014285714285714285,
+        "position": 5.4
       },
       {
         "key": "https://jothiswaroop.com/chennai/",
         "clicks": 1,
-        "impressions": 14,
-        "ctr": 0.07142857142857142,
-        "position": 9.785714285714286
+        "impressions": 15,
+        "ctr": 0.06666666666666667,
+        "position": 9.866666666666667
       },
       {
         "key": "https://jothiswaroop.com/creative-lab/",
         "clicks": 1,
-        "impressions": 22,
-        "ctr": 0.045454545454545456,
-        "position": 20
+        "impressions": 24,
+        "ctr": 0.041666666666666664,
+        "position": 19.083333333333332
       },
       {
         "key": "https://jothiswaroop.com/about/",
         "clicks": 0,
-        "impressions": 64,
+        "impressions": 56,
         "ctr": 0,
-        "position": 15.96875
+        "position": 11.571428571428571
       },
       {
         "key": "https://jothiswaroop.com/ai-ads/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 12
+        "position": 10
       },
       {
         "key": "https://jothiswaroop.com/apply/",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 4,
         "ctr": 0,
-        "position": 33.3
+        "position": 5.5
       },
       {
         "key": "https://jothiswaroop.com/blog/",
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 13,
         "ctr": 0,
-        "position": 13.5
+        "position": 11.307692307692308
       },
       {
         "key": "https://jothiswaroop.com/blog/advertising-indian-manufactured-apparel-brand-uk/",
@@ -1000,16 +1000,16 @@
       {
         "key": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
         "clicks": 0,
-        "impressions": 11,
+        "impressions": 8,
         "ctr": 0,
-        "position": 23.90909090909091
+        "position": 20.125
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
         "clicks": 0,
-        "impressions": 59,
+        "impressions": 53,
         "ctr": 0,
-        "position": 19.983050847457626
+        "position": 17.79245283018868
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-ugc-ads-benefits-limits/",
@@ -1019,32 +1019,11 @@
         "position": 7
       },
       {
-        "key": "https://jothiswaroop.com/blog/dental-clinic-missed-calls-after-hours/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 9
-      },
-      {
         "key": "https://jothiswaroop.com/blog/do-meta-ads-budget-under-1/",
         "clicks": 0,
         "impressions": 30,
         "ctr": 0,
-        "position": 26.2
-      },
-      {
-        "key": "https://jothiswaroop.com/blog/google-ads-b2b-manufacturers-run-search/",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 51
-      },
-      {
-        "key": "https://jothiswaroop.com/blog/learn-performance-marketing-from-zero-2026/",
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 39
+        "position": 23.8
       },
       {
         "key": "https://jothiswaroop.com/blog/meta-ads-dental-clinics-uk-real/",
@@ -1056,16 +1035,9 @@
       {
         "key": "https://jothiswaroop.com/blog/read-meta-ads-report-as-founder/",
         "clicks": 0,
-        "impressions": 26,
+        "impressions": 20,
         "ctr": 0,
-        "position": 25.307692307692307
-      },
-      {
-        "key": "https://jothiswaroop.com/blog/what-4248-wholesale-leads-cost-tirupur/",
-        "clicks": 0,
-        "impressions": 2,
-        "ctr": 0,
-        "position": 59
+        "position": 18.8
       },
       {
         "key": "https://jothiswaroop.com/chennai/ai-automation/",
@@ -1077,16 +1049,16 @@
       {
         "key": "https://jothiswaroop.com/chennai/digital-marketing/",
         "clicks": 0,
-        "impressions": 38,
+        "impressions": 42,
         "ctr": 0,
-        "position": 33.89473684210526
+        "position": 32.45238095238095
       },
       {
         "key": "https://jothiswaroop.com/chennai/lead-generation/",
         "clicks": 0,
-        "impressions": 74,
+        "impressions": 75,
         "ctr": 0,
-        "position": 84.70270270270271
+        "position": 83.58666666666667
       },
       {
         "key": "https://jothiswaroop.com/creative-lab/india/",
@@ -1098,88 +1070,88 @@
       {
         "key": "https://jothiswaroop.com/pricing/",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 7.5
+        "position": 6.666666666666667
       },
       {
         "key": "https://jothiswaroop.com/systems/",
         "clicks": 0,
-        "impressions": 5,
+        "impressions": 4,
         "ctr": 0,
-        "position": 12.2
+        "position": 14.25
       },
       {
         "key": "https://jothiswaroop.com/work/",
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "ctr": 0,
-        "position": 7
+        "position": 8
       },
       {
         "key": "https://jothiswaroop.com/work/angel/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 2,
         "ctr": 0,
-        "position": 24.666666666666668
+        "position": 28.5
       },
       {
         "key": "https://jothiswaroop.com/work/five-elements/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 2,
         "ctr": 0,
-        "position": 17.833333333333332
+        "position": 4
       },
       {
         "key": "https://jothiswaroop.com/work/kalavridhi/",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 2,
         "ctr": 0,
-        "position": 40.625
+        "position": 4
       },
       {
         "key": "https://jothiswaroop.com/work/nova/",
         "clicks": 0,
         "impressions": 5,
         "ctr": 0,
-        "position": 9.2
+        "position": 8.2
       },
       {
         "key": "https://jothiswaroop.com/work/ram/",
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "ctr": 0,
-        "position": 21.25
+        "position": 22.333333333333332
       },
       {
         "key": "https://jothiswaroop.com/work/sathyam/",
         "clicks": 0,
-        "impressions": 12,
+        "impressions": 7,
         "ctr": 0,
-        "position": 18.833333333333332
+        "position": 14
       },
       {
         "key": "https://jothiswaroop.com/work/srr/",
         "clicks": 0,
-        "impressions": 10,
+        "impressions": 8,
         "ctr": 0,
-        "position": 16.7
+        "position": 14
       },
       {
         "key": "https://jothiswaroop.com/work/tharunis/",
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0,
-        "position": 10
+        "position": 8
       }
     ],
     "countries": [
       {
         "key": "ind",
-        "clicks": 4,
-        "impressions": 249,
-        "ctr": 0.01606425702811245,
-        "position": 38.911646586345384
+        "clicks": 3,
+        "impressions": 253,
+        "ctr": 0.011857707509881422,
+        "position": 38.5098814229249
       },
       {
         "key": "are",
@@ -1219,9 +1191,9 @@
       {
         "key": "bra",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 7,
         "ctr": 0,
-        "position": 28.125
+        "position": 29.428571428571427
       },
       {
         "key": "can",
@@ -1247,18 +1219,18 @@
     ],
     "devices": [
       {
-        "key": "DESKTOP",
-        "clicks": 2,
-        "impressions": 254,
-        "ctr": 0.007874015748031496,
-        "position": 30.976377952755904
-      },
-      {
         "key": "MOBILE",
         "clicks": 2,
-        "impressions": 148,
-        "ctr": 0.013513513513513514,
-        "position": 35.439189189189186
+        "impressions": 149,
+        "ctr": 0.013422818791946308,
+        "position": 34.90604026845637
+      },
+      {
+        "key": "DESKTOP",
+        "clicks": 1,
+        "impressions": 233,
+        "ctr": 0.004291845493562232,
+        "position": 29.643776824034333
       },
       {
         "key": "TABLET",
@@ -1271,8 +1243,8 @@
   },
   "cloudflare": {
     "range": {
-      "start": "2026-11-28",
-      "end": "2026-12-28"
+      "start": "2026-11-29",
+      "end": "2026-12-29"
     },
     "totals": {
       "views": 0,
@@ -1287,12 +1259,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1795737600000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1465,6 +1431,12 @@
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
         "Date": "/Date(1798243200000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1798329600000)/",
         "Impressions": 0
       }
     ],
@@ -1742,8 +1714,8 @@
   },
   "indexStatus": {
     "checked": 34,
-    "indexed": 31,
-    "notIndexed": 3,
+    "indexed": 33,
+    "notIndexed": 1,
     "urls": [
       {
         "url": "https://jothiswaroop.com/",
@@ -1777,8 +1749,13 @@
       },
       {
         "url": "https://jothiswaroop.com/services/",
-        "verdict": "ERROR",
-        "detail": "Internal error encountered."
+        "verdict": "NEUTRAL",
+        "coverage": "Discovered - currently not indexed",
+        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+        "lastCrawl": null,
+        "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+        "indexing": "INDEXING_STATE_UNSPECIFIED",
+        "canonical": null
       },
       {
         "url": "https://jothiswaroop.com/pricing/",
@@ -1812,8 +1789,13 @@
       },
       {
         "url": "https://jothiswaroop.com/audit/",
-        "verdict": "ERROR",
-        "detail": "Internal error encountered."
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-12-11T00:56:09Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
+        "canonical": null
       },
       {
         "url": "https://jothiswaroop.com/blog/",
@@ -1977,8 +1959,13 @@
       },
       {
         "url": "https://jothiswaroop.com/blog/learn-performance-marketing-from-zero-2026/",
-        "verdict": "ERROR",
-        "detail": "Internal error encountered."
+        "verdict": "PASS",
+        "coverage": "Submitted and indexed",
+        "crawledAs": "MOBILE",
+        "lastCrawl": "2026-11-05T02:13:11Z",
+        "robots": "ALLOWED",
+        "indexing": "INDEXING_ALLOWED",
+        "canonical": null
       },
       {
         "url": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
