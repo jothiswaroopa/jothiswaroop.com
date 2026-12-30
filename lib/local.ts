@@ -29,7 +29,7 @@ export type LocalPage = {
 };
 
 /** When these pages last changed in substance. Shown on the page and used as dateModified. */
-export const localUpdated = "2026-12-20";
+export const localUpdated = "2026-12-30";
 
 /** Who wrote the pages and why they're worth trusting: facts already published in llms.txt. */
 export const localAuthor = {
@@ -102,11 +102,11 @@ export const localPages: LocalPage[] = [
     slug: "lead-generation",
     name: "Lead generation",
     serviceType: "Lead generation",
-    title: "Lead Generation Company in Chennai: Meta Ads for Enquiries | Jothi Swaroop",
-    description: "Lead generation in Chennai with Meta lead ads and WhatsApp campaigns: 7,341 lead-form submissions across nine ad accounts, every one counted from Ads Manager.",
-    h1: "Lead generation in Chennai: enquiries from Meta ads, every one on record",
+    title: "Facebook & Meta Lead Generation Ads in Chennai | Jothi Swaroop",
+    description: "Facebook and Instagram lead generation in Chennai with Meta lead ads and WhatsApp campaigns: 7,341 lead-form submissions across nine ad accounts, each counted from Ads Manager.",
+    h1: "Facebook and Instagram lead generation in Chennai, every enquiry on record",
     answer:
-      "For lead generation in Chennai, Jothi Swaroop runs Meta lead ads and WhatsApp click-to-message campaigns on Facebook and Instagram, then sets up the follow-up so every enquiry gets an answer. Across nine ad accounts that has produced 7,341 lead-form submissions and 876 conversations, including 4,248 wholesale buyer leads for one Tirupur manufacturer at ₹16.58 each.",
+      "For lead generation in Chennai, Jothi Swaroop runs Facebook and Instagram lead ads (Meta lead forms) and WhatsApp click-to-message campaigns, then sets up the follow-up so every enquiry gets an answer. Across nine ad accounts that has produced 7,341 lead-form submissions and 876 conversations, including 4,248 wholesale buyer leads for one Tirupur manufacturer at ₹16.58 each.",
     proof: [
       { value: "7,341", label: "lead-form submissions across 9 ad accounts", href: "/work/" },
       { value: "876", label: "conversations started from ads" },
@@ -134,11 +134,19 @@ export const localPages: LocalPage[] = [
           "Manufacturers selling to the trade: 4,248 wholesale buyer leads for Nova Attire, 1,349 form leads and 240 WhatsApp conversations for Sathyam Labels, and 323 retailer leads for Sri Raja Rajeswari Traders in Chennai. Retail: 321 conversations for Tharunis Jewellery's four Chennai showrooms. Food: 84 order leads for a Chennai home bakery at ₹200 a day.",
         ],
       },
+      {
+        h: "Choosing a Facebook lead generation agency in Chennai",
+        p: [
+          "Ask any agency, me included, for four things before you sign. Ads Manager screenshots from real accounts, not a slide of logos. Cost per lead measured over the whole campaign, not its best week. How many leads were junk, and how that was counted. And who answers a lead at 9 pm, because the reply decides whether the money spent on the ad becomes a sale.",
+          "The figures on this page link to the case studies and their Ads Manager screenshots, so you can check the first two before we speak.",
+        ],
+      },
     ],
     faqs: [
       { q: "How much does a lead cost in Chennai?", a: "In my Indian B2B accounts, between ₹16.58 and ₹33 per lead-form submission, measured lifetime in Ads Manager. A Chennai pooja-products distributor paid ₹37.15 a lead, and a home bakery ₹47 to ₹77. Your number depends on the product, the creative and the season." },
       { q: "How fast do the leads start?", a: "Nova Attire said, in Tamil: within ten days, 150-plus enquiries came in, and we are converting many of them. How fast yours start depends on the product, the creative and the season." },
       { q: "Are the leads genuine?", a: "Nova Attire tracked every lead live in a Google Sheet and reported that only about 5–6% were junk; the rest were relevant to their niche. Every lead is a Meta lead-form submission recorded in Meta's own lead centre." },
+      { q: "Are Facebook lead ads and Meta lead ads the same thing?", a: "Yes. Meta is the company behind Facebook and Instagram, and a Meta lead ad is the lead-form ad that runs on both. The person fills in their details inside the app without visiting a website, so it works even for a business without a site." },
       { q: "Do you guarantee a number of leads?", a: "No. The first month is a test, not a promise, with one weekly number you can check in Ads Manager yourself." },
       { q: "Do you only work with Chennai businesses?", a: "No. Clients include manufacturers in Tirupur, a showroom in Tindivanam, and campaigns for buyers in the UK, the US and Canada. Chennai is home base." },
     ],
@@ -154,11 +162,11 @@ export const localPages: LocalPage[] = [
     slug: "ai-automation",
     name: "AI automation",
     serviceType: "AI automation",
-    title: "AI Automation Agency in Chennai: WhatsApp, Voice & Back Office | Jothi Swaroop",
-    description: "AI automation for Chennai businesses: instant WhatsApp replies, AI voice receptionists, invoice and reorder agents and renewal reminders. Nine systems live.",
-    h1: "AI automation in Chennai: replies, bookings and paperwork, handled by systems",
+    title: "AI & Marketing Automation Agency in Chennai | Jothi Swaroop",
+    description: "AI and marketing automation for Chennai businesses: instant WhatsApp replies to every enquiry, AI voice receptionists, invoice and reorder agents, renewal reminders. Nine systems live.",
+    h1: "AI and marketing automation in Chennai: replies, bookings and paperwork, handled by systems",
     answer:
-      "Jothi Swaroop builds AI automation for businesses in Chennai: WhatsApp replies within seconds, AI voice receptionists that book appointments, invoice and reorder agents, and renewal reminders. Nine systems are live in client businesses today, built in n8n with OpenAI or Claude on the tools the business already uses, and the business owns every workflow.",
+      "Jothi Swaroop builds AI and marketing automation for businesses in Chennai: WhatsApp replies within seconds, AI voice receptionists that book appointments, invoice and reorder agents, and renewal reminders. Nine systems are live in client businesses today, built in n8n with OpenAI or Claude on the tools the business already uses, and the business owns every workflow.",
     proof: [
       { value: "9", label: "automations live in client businesses", href: "/systems/" },
       { value: "Voice AI", label: "receptionist that answers a dental clinic's phone and books into its calendar", href: "/systems/" },
@@ -169,6 +177,13 @@ export const localPages: LocalPage[] = [
         h: "What can be automated",
         p: [
           "Anything a person does the same way every time: replying to every WhatsApp, email or web enquiry, booking appointments into a calendar, sending invoices and payment reminders, chasing renewals, collecting documents, logging orders to a sheet, and sending the owner a weekly summary.",
+        ],
+      },
+      {
+        h: "Marketing automation: the follow-up after the ad",
+        p: [
+          "Marketing automation is the same work pointed at sales. Every enquiry from an ad gets an instant WhatsApp reply, every lead is logged to a sheet, and anyone who said 'later' gets a reminder, so the business follows up without anyone having to remember.",
+          "It matters because a lead that waits for a reply can go cold. It runs alongside the Meta ads, so nothing is lost between the ad and the answer.",
         ],
       },
       {
@@ -189,6 +204,7 @@ export const localPages: LocalPage[] = [
     ],
     faqs: [
       { q: "What can AI automation do for a small business in Chennai?", a: "Reply to every WhatsApp, email or web enquiry within seconds, book appointments into your calendar, send invoices and payment reminders, chase renewals, collect documents, log orders to a sheet, and send you a weekly summary. A dental clinic's AI receptionist and a Chennai Company Secretary's compliance reminders are two of the nine systems live today." },
+      { q: "What is the difference between marketing automation and AI automation?", a: "Marketing automation follows up a lead: the instant reply, the lead sheet, the reminder. AI automation is wider and covers the back office too, such as invoices, documents and renewals. Many businesses start with the first, because a lead that waits for a reply can go cold." },
       { q: "Do I have to change my software?", a: "No. The systems are built on what you already use: WhatsApp Business, Google Sheets, your CRM, Cal.com, Razorpay or Stripe." },
       { q: "Who owns the automation?", a: "You do. Every workflow lives in your accounts, and nothing sits in a vendor account you can't open." },
       { q: "What happens when the AI isn't sure?", a: "A person handles it. The dental clinic's receptionist, for example, hands off to the front desk by SMS when a human is needed." },

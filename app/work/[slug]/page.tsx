@@ -184,6 +184,10 @@ export default async function CasePage({ params }: { params: Promise<{ slug: str
             {others.map((o) => <li key={o.slug}><Link href={`/work/${o.slug}/`} className="underline-slide text-ink">{o.client} <span className="text-sm">· {o.result}</span></Link></li>)}
           </ul>
           <p className="mt-6 text-sm text-ink">The service behind this account: <Link href="/services/#meta-facebook-instagram-ads" className="underline-slide text-ink">Meta ads — Facebook &amp; Instagram</Link>.</p>
+          {/* 30 Dec 2026: Chennai cases are the proof for the Chennai service pages, so they link to them. */}
+          {c.location === "Chennai" && (
+            <p className="mt-2 text-sm text-ink">More from Chennai: <Link href="/chennai/lead-generation/" className="underline-slide text-ink">lead generation in Chennai</Link> and <Link href="/chennai/digital-marketing/" className="underline-slide text-ink">digital marketing in Chennai</Link>.</p>
+          )}
         </section>
 
         <div className="mt-16 flex flex-wrap gap-4"><Button href="/apply/">Apply</Button><Button href="/audit/" variant="ghost">Free audit</Button></div>
