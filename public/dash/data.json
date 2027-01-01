@@ -1,32 +1,25 @@
 {
-  "generatedAt": "2026-12-31T03:48:47.223Z",
+  "generatedAt": "2027-01-01T03:56:11.578Z",
   "site": "https://jothiswaroop.com",
   "gsc": {
     "site": "sc-domain:jothiswaroop.com",
     "range": {
-      "start": "2026-12-01",
-      "end": "2026-12-29"
+      "start": "2026-12-02",
+      "end": "2026-12-30"
     },
     "totals": {
       "clicks": 3,
-      "impressions": 391,
-      "ctr": 0.0076726342710997444,
-      "position": 32.28644501278772
+      "impressions": 398,
+      "ctr": 0.007537688442211055,
+      "position": 32.48994974874372
     },
     "previous": {
       "clicks": 15,
-      "impressions": 323,
-      "ctr": 0.04643962848297214,
-      "position": 16.873065015479877
+      "impressions": 327,
+      "ctr": 0.045871559633027525,
+      "position": 16.770642201834864
     },
     "daily": [
-      {
-        "key": "2026-09-30",
-        "clicks": 0,
-        "impressions": 4,
-        "ctr": 0,
-        "position": 7.5
-      },
       {
         "key": "2026-10-01",
         "clicks": 0,
@@ -656,9 +649,23 @@
         "impressions": 12,
         "ctr": 0,
         "position": 11.916666666666666
+      },
+      {
+        "key": "2026-12-30",
+        "clicks": 0,
+        "impressions": 15,
+        "ctr": 0,
+        "position": 24.8
       }
     ],
     "queries": [
+      {
+        "key": "\"ai marketing automations\"",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
       {
         "key": "ad labs sora collection",
         "clicks": 0,
@@ -690,9 +697,9 @@
       {
         "key": "facebook lead generation agency chennai",
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 24,
         "ctr": 0,
-        "position": 86.30434782608695
+        "position": 86.08333333333333
       },
       {
         "key": "how ai search engines choose brands",
@@ -844,9 +851,9 @@
       {
         "key": "lead generation facebook ads chennai",
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 26,
         "ctr": 0,
-        "position": 86.375
+        "position": 85.73076923076923
       },
       {
         "key": "lead generation services in chennai",
@@ -879,9 +886,9 @@
       {
         "key": "meta lead generation ads chennai",
         "clicks": 0,
-        "impressions": 24,
+        "impressions": 25,
         "ctr": 0,
-        "position": 84.08333333333333
+        "position": 83.64
       },
       {
         "key": "nova attire",
@@ -931,22 +938,15 @@
         "impressions": 2,
         "ctr": 0,
         "position": 10
-      },
-      {
-        "key": "tharunis jewellery",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 8
       }
     ],
     "pages": [
       {
         "key": "https://jothiswaroop.com/",
         "clicks": 1,
-        "impressions": 75,
-        "ctr": 0.013333333333333334,
-        "position": 5.4
+        "impressions": 73,
+        "ctr": 0.0136986301369863,
+        "position": 5.5479452054794525
       },
       {
         "key": "https://jothiswaroop.com/chennai/",
@@ -958,16 +958,16 @@
       {
         "key": "https://jothiswaroop.com/creative-lab/",
         "clicks": 1,
-        "impressions": 25,
-        "ctr": 0.04,
-        "position": 20.2
+        "impressions": 23,
+        "ctr": 0.043478260869565216,
+        "position": 21.434782608695652
       },
       {
         "key": "https://jothiswaroop.com/about/",
         "clicks": 0,
-        "impressions": 60,
+        "impressions": 61,
         "ctr": 0,
-        "position": 10.6
+        "position": 10.081967213114755
       },
       {
         "key": "https://jothiswaroop.com/ai-ads/",
@@ -986,30 +986,30 @@
       {
         "key": "https://jothiswaroop.com/blog/",
         "clicks": 0,
-        "impressions": 13,
+        "impressions": 12,
         "ctr": 0,
-        "position": 11.307692307692308
+        "position": 11.333333333333334
       },
       {
         "key": "https://jothiswaroop.com/blog/advertising-indian-manufactured-apparel-brand-uk/",
         "clicks": 0,
-        "impressions": 8,
+        "impressions": 9,
         "ctr": 0,
-        "position": 10.375
+        "position": 10.444444444444445
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-generated-product-video-ads-small/",
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 5,
         "ctr": 0,
-        "position": 13.833333333333334
+        "position": 15
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-search-chooses-which-businesses-recommend/",
         "clicks": 0,
-        "impressions": 47,
+        "impressions": 48,
         "ctr": 0,
-        "position": 18.382978723404257
+        "position": 18.020833333333332
       },
       {
         "key": "https://jothiswaroop.com/blog/ai-ugc-ads-benefits-limits/",
@@ -1021,16 +1021,9 @@
       {
         "key": "https://jothiswaroop.com/blog/do-meta-ads-budget-under-1/",
         "clicks": 0,
-        "impressions": 28,
+        "impressions": 27,
         "ctr": 0,
-        "position": 22.285714285714285
-      },
-      {
-        "key": "https://jothiswaroop.com/blog/meta-ads-dental-clinics-uk-real/",
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 7
+        "position": 22.85185185185185
       },
       {
         "key": "https://jothiswaroop.com/blog/read-meta-ads-report-as-founder/",
@@ -1042,9 +1035,9 @@
       {
         "key": "https://jothiswaroop.com/chennai/ai-automation/",
         "clicks": 0,
-        "impressions": 23,
+        "impressions": 24,
         "ctr": 0,
-        "position": 47.91304347826087
+        "position": 46.291666666666664
       },
       {
         "key": "https://jothiswaroop.com/chennai/digital-marketing/",
@@ -1056,9 +1049,9 @@
       {
         "key": "https://jothiswaroop.com/chennai/lead-generation/",
         "clicks": 0,
-        "impressions": 76,
+        "impressions": 81,
         "ctr": 0,
-        "position": 82.51315789473684
+        "position": 81.25925925925925
       },
       {
         "key": "https://jothiswaroop.com/creative-lab/india/",
@@ -1149,9 +1142,9 @@
       {
         "key": "ind",
         "clicks": 3,
-        "impressions": 261,
-        "ctr": 0.011494252873563218,
-        "position": 37.490421455938694
+        "impressions": 268,
+        "ctr": 0.011194029850746268,
+        "position": 37.74626865671642
       },
       {
         "key": "are",
@@ -1191,9 +1184,9 @@
       {
         "key": "bra",
         "clicks": 0,
-        "impressions": 7,
+        "impressions": 6,
         "ctr": 0,
-        "position": 29.428571428571427
+        "position": 28.333333333333332
       },
       {
         "key": "can",
@@ -1221,16 +1214,16 @@
       {
         "key": "MOBILE",
         "clicks": 2,
-        "impressions": 148,
-        "ctr": 0.013513513513513514,
-        "position": 33.42567567567568
+        "impressions": 155,
+        "ctr": 0.012903225806451613,
+        "position": 32.41290322580645
       },
       {
         "key": "DESKTOP",
         "clicks": 1,
         "impressions": 235,
         "ctr": 0.00425531914893617,
-        "position": 29.66808510638298
+        "position": 30.646808510638298
       },
       {
         "key": "TABLET",
@@ -1243,8 +1236,8 @@
   },
   "cloudflare": {
     "range": {
-      "start": "2026-12-01",
-      "end": "2026-12-31"
+      "start": "2026-12-02",
+      "end": "2027-01-01"
     },
     "totals": {
       "views": 0,
@@ -1259,12 +1252,6 @@
   },
   "bing": {
     "traffic": [
-      {
-        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
-        "Clicks": 0,
-        "Date": "/Date(1795996800000)/",
-        "Impressions": 0
-      },
       {
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
@@ -1437,6 +1424,12 @@
         "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
         "Clicks": 0,
         "Date": "/Date(1798502400000)/",
+        "Impressions": 0
+      },
+      {
+        "__type": "RankAndTrafficStats:#Microsoft.Bing.Webmaster.Api",
+        "Clicks": 0,
+        "Date": "/Date(1798588800000)/",
         "Impressions": 0
       }
     ],
@@ -1697,7 +1690,7 @@
     ]
   },
   "spend": {
-    "month": "2026-12",
+    "month": "2027-01",
     "cap": 9,
     "spent": 0,
     "by": {},
@@ -1722,7 +1715,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-12-29T08:32:22Z",
+        "lastCrawl": "2027-01-01T00:18:37Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
@@ -1750,8 +1743,8 @@
       {
         "url": "https://jothiswaroop.com/services/",
         "verdict": "NEUTRAL",
-        "coverage": "URL is unknown to Google",
-        "crawledAs": "",
+        "coverage": "Discovered - currently not indexed",
+        "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
         "lastCrawl": null,
         "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
         "indexing": "INDEXING_STATE_UNSPECIFIED",
@@ -1792,7 +1785,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-12-11T00:56:09Z",
+        "lastCrawl": "2026-12-31T10:24:05Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
@@ -1872,7 +1865,7 @@
         "verdict": "PASS",
         "coverage": "Submitted and indexed",
         "crawledAs": "MOBILE",
-        "lastCrawl": "2026-12-09T18:56:12Z",
+        "lastCrawl": "2026-12-31T12:24:51Z",
         "robots": "ALLOWED",
         "indexing": "INDEXING_ALLOWED",
         "canonical": null
